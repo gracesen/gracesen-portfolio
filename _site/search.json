@@ -418,5 +418,19 @@
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Thank You",
     "text": "Thank You\nThank you for reviewing my portfolio.\nI am interested in opportunities related to digital marketing, marketing analytics, and customer insights.\nVisit my portfolio\nContact me\nLinkedIn"
+  },
+  {
+    "objectID": "website-traffic-analytics.html",
+    "href": "website-traffic-analytics.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Overview\nThis report analyzes traffic to my professional portfolio website using Google Analytics 4 (GA4).\nThe purpose is to understand how visitors find the website, which pages they view, and how they engage with the content.\n\n\nData Source\n\nWebsite: https://gracesenportfolio.netlify.app/\nData source: Google Analytics 4\nAnalysis period: [Enter start date] to [Enter end date]\nDate accessed: [Enter access date]\n\n\n\nKey Metrics\n\n\n\nMetric\nValue\n\n\n\n\nUsers\n[Enter value]\n\n\nSessions\n[Enter value]\n\n\nEngaged sessions\n[Enter value]\n\n\nEngagement rate\n[Enter value]\n\n\nPage views\n[Enter value]\n\n\n\n\n\nTraffic Sources\nThe main traffic sources during the analysis period were:\n\n[Source 1]\n[Source 2]\n[Source 3]\n\n\n\nMost Visited Pages\nThe most visited pages were:\n\n[Page 1]\n[Page 2]\n[Page 3]\n\n\n\nDevice Usage\nMost visitors accessed the website using:\n\n[Desktop/mobile/tablet]\n[Percentage if available]\n\n\n\nFindings\nThe initial results suggest that [write one or two observations based on your GA4 results].\n\n\nRecommendations\nBased on the initial traffic data, I recommend:\n\nMaking the résumé link easy to find.\nAdding stronger links between project pages.\nImproving the mobile experience.\nContinuing to collect data before making long-term conclusions.\n\n\n\nLimitations\nThis is an initial analysis based on a limited data-collection period. The results may change as more people visit the website. Self-visits and the small number of users may also affect the findings."
+  },
+  {
+    "objectID": "website-traffic-codebook.qmd.html",
+    "href": "website-traffic-codebook.qmd.html",
+    "title": "Website Traffic Analytics Codebook",
+    "section": "",
+    "text": "Purpose\nThis codebook defines the fields and metrics used in the Website Traffic Analytics report.\n\n\nData Source\nThe data comes from Google Analytics 4 for:\nGrace Sen Portfolio\n\n\nField Definitions\n\n\n\n\n\n\n\n\n\nField\nDefinition\nSource\nCaveat\n\n\n\n\nDate\nDate associated with the traffic record\nGA4\nUses the GA4 property time zone\n\n\nUsers\nNumber of users who visited the website\nGA4\nMay be affected by consent settings\n\n\nSessions\nNumber of visits to the website\nGA4\nOne user may have multiple sessions\n\n\nEngaged sessions\nSessions with meaningful engagement\nGA4\nBased on GA4 engagement rules\n\n\nEngagement rate\nEngaged sessions divided by total sessions\nGA4\nThis is not a conversion rate\n\n\nPage path\nPage URL visited by the user\nGA4\nQuery parameters may create separate paths\n\n\nPage views\nNumber of page-view events\nGA4\nRepeated views are counted\n\n\nSession source\nSource that brought the visitor\nGA4\nMissing tracking information may appear as direct\n\n\nSession medium\nMedium associated with the session\nGA4\nUTM tagging affects this field\n\n\nDevice category\nDesktop, mobile, or tablet\nGA4\nBased on detected device information\n\n\nEvent count\nTotal number of tracked events\nGA4\nDepends on the tracking setup\n\n\n\n\n\nMetric Notes\nThe results should be interpreted as an initial website baseline. Because the website is new, the number of visitors may be limited. Self-visits, privacy settings, and consent choices may also affect the reported values."
   }
 ]

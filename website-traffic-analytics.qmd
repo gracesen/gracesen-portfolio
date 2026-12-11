@@ -1,0 +1,70 @@
+---
+title: "Website Traffic Analytics"
+author: "Grace Sen"
+format:
+  html:
+    toc: true
+---
+
+# Overview
+
+This report analyzes traffic to my professional portfolio website using Google Analytics 4 (GA4).
+
+The purpose is to understand how visitors find the website, which pages they view, and how they engage with the content.
+
+# Data Source
+
+- **Website:** <https://gracesenportfolio.netlify.app/>
+- **Data source:** Google Analytics 4
+- **Analysis period:** \[Enter start date\] to \[Enter end date\]
+- **Date accessed:** \[Enter access date\]
+
+# Key Metrics
+
+| Metric           |           Value |
+|------------------|----------------:|
+| Users            | \[Enter value\] |
+| Sessions         | \[Enter value\] |
+| Engaged sessions | \[Enter value\] |
+| Engagement rate  | \[Enter value\] |
+| Page views       | \[Enter value\] |
+
+# Traffic Sources
+
+The main traffic sources during the analysis period were:
+
+- \[Source 1\]
+- \[Source 2\]
+- \[Source 3\]
+
+# Most Visited Pages
+
+The most visited pages were:
+
+1.  \[Page 1\]
+2.  \[Page 2\]
+3.  \[Page 3\]
+
+# Device Usage
+
+Most visitors accessed the website using:
+
+- \[Desktop/mobile/tablet\]
+- \[Percentage if available\]
+
+# Findings
+
+The initial results suggest that \[write one or two observations based on your GA4 results\].
+
+# Recommendations
+
+Based on the initial traffic data, I recommend:
+
+- Making the résumé link easy to find.
+- Adding stronger links between project pages.
+- Improving the mobile experience.
+- Continuing to collect data before making long-term conclusions.
+
+# Limitations
+
+This is an initial analysis based on a limited data-collection period. The results may change as more people visit the website. Self-visits and the small number of users may also affect the findings.
