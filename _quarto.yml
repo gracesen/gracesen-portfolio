@@ -3,16 +3,31 @@ project:
 
 website:
   title: "Grace Sen"
+  site-url: "https://gracesenportfolio.netlify.app/"
+  description: "Grace Sen's digital marketing and marketing analytics portfolio."
   navbar:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Marketing Analytics"
-        href: marketing-analytics.qmd
+
       - text: "Digital Marketing"
         href: strategic-marketing.qmd
+
+      - text: "Marketing Analytics"
+        href: marketing-analytics.qmd
+
       - text: "Résumé"
         href: resume.qmd
+
+      - text: "Presentation"
+        href: presentation.qmd
+
+      - text: "Website Traffic"
+        menu:
+          - text: "Traffic Analytics"
+            href: website-traffic-analytics.qmd
+          - text: "Codebook"
+            href: website-traffic-codebook.qmd
 
 
 format:
