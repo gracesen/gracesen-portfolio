@@ -21,6 +21,27 @@
     "text": "Form submitted."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi 👋 I’m Grace Sen",
+    "section": "",
+    "text": "I enjoy using data and digital tools to understand customer behavior, evaluate marketing performance, and develop practical recommendations.\nI look beyond the numbers to understand the story behind them and communicate insights in a clear, useful way."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Hi 👋 I’m Grace Sen",
+    "section": "About Me",
+    "text": "About Me\nI am currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona and expect to graduate in 2027. I also hold a B.A. in International Relations from Saigon University in Vietnam.\nMy experience includes:\n\nDigital marketing\nE-commerce\nSocial media marketing\nMarketing research\nData analysis\n\nI have worked with tools such as GA4, Looker Studio, R, Quarto, SQL, Qualtrics, Shopify, and SEMrush."
+  },
+  {
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "Hi 👋 I’m Grace Sen",
+    "section": "Let’s Connect!",
+    "text": "Let’s Connect!\nYou can email me or connect on LinkedIn."
+  },
+  {
     "objectID": "strategic-marketing.html",
     "href": "strategic-marketing.html",
     "title": "Digital Marketing",
@@ -49,11 +70,11 @@
     "text": "Wellness Ranch Therapy\n\n\n\n\nI evaluated Wellness Ranch Therapy’s digital presence and developed recommendations to improve awareness, engagement, donations, and client growth.\nMy work included social media performance analysis, audience segmentation, competitor research, email marketing, influencer partnerships, website improvements, and Facebook fundraising.\nSkills: Social media analytics, content strategy, email marketing, influencer marketing, competitive analysis, and website strategy."
   },
   {
-    "objectID": "strategic-marketing.html#e-commerce-livestream-host-onpoint-vietnam",
-    "href": "strategic-marketing.html#e-commerce-livestream-host-onpoint-vietnam",
+    "objectID": "strategic-marketing.html#e-commerce-livestream-host-onpoint",
+    "href": "strategic-marketing.html#e-commerce-livestream-host-onpoint",
     "title": "Digital Marketing",
-    "section": "E-Commerce Livestream Host — OnPoint Vietnam",
-    "text": "E-Commerce Livestream Host — OnPoint Vietnam\n\n\n\n\n\nI hosted livestream shopping sessions on Shopee, Lazada, and TikTok Shop. I presented products, communicated promotional offers, and responded to customer questions in real time. Some sessions generated up to approximately $8,000 in revenue.\nSkills: Livestream marketing, product presentation, customer engagement, social content, and e-commerce."
+    "section": "E-Commerce Livestream Host — OnPoint",
+    "text": "E-Commerce Livestream Host — OnPoint\n\n\nI hosted livestream shopping sessions on Shopee, Lazada, and TikTok Shop. I presented products, communicated promotional offers, and answered customer questions in real time. Some sessions generated up to approximately $8,000 in revenue.\nSkills: Livestream marketing, customer engagement, social content, product presentation, and e-commerce."
   },
   {
     "objectID": "strategic-marketing.html#marketing-intern-van-lang-culture-jsc",
@@ -63,18 +84,32 @@
     "text": "Marketing Intern — Van Lang Culture JSC\n\n\n\n\nI supported promotional events, social media content, and e-commerce marketing activities. My work included helping organize book promotions and environmental campaigns at colleges and universities, as well as managing product and promotional information across digital platforms.\nSkills: Event management, content creation, social media marketing, promotional support, and e-commerce."
   },
   {
+    "objectID": "projects/qualtrics-project.html",
+    "href": "projects/qualtrics-project.html",
+    "title": "Qualtrics Survey Design",
+    "section": "",
+    "text": "In this project, I created and customized a Qualtrics survey. I applied survey flow, response validation, embedded data, and question logic."
+  },
+  {
     "objectID": "projects/qualtrics-project.html#project-overview",
     "href": "projects/qualtrics-project.html#project-overview",
     "title": "Qualtrics Survey Design",
-    "section": "Project Overview",
-    "text": "Project Overview\nIn this project, I created and customized a Qualtrics survey. I applied survey flow, response validation, embedded data, and question logic."
+    "section": "",
+    "text": "In this project, I created and customized a Qualtrics survey. I applied survey flow, response validation, embedded data, and question logic."
+  },
+  {
+    "objectID": "projects/marketing-analytics/marketing-dashboard.html",
+    "href": "projects/marketing-analytics/marketing-dashboard.html",
+    "title": "Interactive Digital Marketing Dashboard",
+    "section": "",
+    "text": "This individual project transformed a digital marketing campaign dataset into two reporting tools: a static Quarto dashboard and an interactive Shiny application.\nThe dataset contained 8,000 customer records covering demographics, campaign types, website engagement, email activity, purchase history, loyalty points, and conversion."
   },
   {
     "objectID": "projects/marketing-analytics/marketing-dashboard.html#project-overview",
     "href": "projects/marketing-analytics/marketing-dashboard.html#project-overview",
     "title": "Interactive Digital Marketing Dashboard",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis individual project transformed a digital marketing campaign dataset into two reporting tools: a static Quarto dashboard and an interactive Shiny application.\nThe dataset contained 8,000 customer records covering demographics, campaign types, website engagement, email activity, purchase history, loyalty points, and conversion."
+    "section": "",
+    "text": "This individual project transformed a digital marketing campaign dataset into two reporting tools: a static Quarto dashboard and an interactive Shiny application.\nThe dataset contained 8,000 customer records covering demographics, campaign types, website engagement, email activity, purchase history, loyalty points, and conversion."
   },
   {
     "objectID": "projects/marketing-analytics/marketing-dashboard.html#dashboard-features",
@@ -105,11 +140,18 @@
     "text": "Project Links\n\nView the Quarto dashboard\nView the interactive Shiny application\nView the GitHub repository"
   },
   {
+    "objectID": "projects/marketing-analytics/conversion-modeling.html",
+    "href": "projects/marketing-analytics/conversion-modeling.html",
+    "title": "Customer Conversion Prediction",
+    "section": "",
+    "text": "This individual project applied supervised machine learning to predict whether a customer would convert after exposure to a digital marketing campaign.\nThe analysis followed a complete modeling workflow that included data preparation, training and testing splits, preprocessing, cross-validation, model comparison, and feature-importance analysis."
+  },
+  {
     "objectID": "projects/marketing-analytics/conversion-modeling.html#project-overview",
     "href": "projects/marketing-analytics/conversion-modeling.html#project-overview",
     "title": "Customer Conversion Prediction",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis individual project applied supervised machine learning to predict whether a customer would convert after exposure to a digital marketing campaign.\nThe analysis followed a complete modeling workflow that included data preparation, training and testing splits, preprocessing, cross-validation, model comparison, and feature-importance analysis."
+    "section": "",
+    "text": "This individual project applied supervised machine learning to predict whether a customer would convert after exposure to a digital marketing campaign.\nThe analysis followed a complete modeling workflow that included data preparation, training and testing splits, preprocessing, cross-validation, model comparison, and feature-importance analysis."
   },
   {
     "objectID": "projects/marketing-analytics/conversion-modeling.html#models-compared",
@@ -147,172 +189,18 @@
     "text": "Project Links\n\nView the complete report\nView the GitHub repository"
   },
   {
+    "objectID": "projects/cep-project.html",
+    "href": "projects/cep-project.html",
+    "title": "Avenue Shabu CEP",
+    "section": "",
+    "text": "This project examines how Avenue Shabu can use customer and marketing data to support sales growth and improve marketing decisions."
+  },
+  {
     "objectID": "projects/cep-project.html#project-overview",
     "href": "projects/cep-project.html#project-overview",
     "title": "Avenue Shabu CEP",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis project examines how Avenue Shabu can use customer and marketing data to support sales growth and improve marketing decisions."
-  },
-  {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Résumé",
     "section": "",
-    "text": "View or download my PDF résumé\n\nProfessional Summary\nDigital marketing graduate student with experience in e-commerce, content creation, and marketing analytics. Skilled in GA4, Looker Studio, Shopify, and R, with a strong interest in data-driven marketing, customer insights, and dashboard development.\n\n\nTechnical Skills\n\nMarketing Analytics: GA4, Looker Studio, campaign-performance analysis\nData Analysis: R, RStudio, data wrangling, and data visualization\nE-Commerce: Shopify and Google Merchant Center\nDigital Marketing: SEO, email marketing, social media marketing, influencer marketing, and content marketing\nMarketing Strategy: Campaign planning and data-driven recommendations\nContent and Communication: Content creation, presentations, livestream hosting, and audience engagement\nAdditional Tools: PowerPoint, Canva, and basic Adobe Photoshop\n\n\n\nEducation\n\n\n\n\n\n\n\n\n\nDegree\nYear\nField\nInstitution\n\n\n\n\nMaster of Science in Digital Marketing\n2025-Expected 2027\nDigital Marketing\nCalifornia State Polytechnic University, Pomona\n\n\nBachelor’s Degree in International Relations\n2019-2023\nInternational Relations\nSaigon University, Vietnam\n\n\n\n\n\nWork Experience\n\nDigital Marketing Micro-Internships\nWellness Ranch Therapy and CPP Farm Store\n\nDeveloped digital marketing strategies, email campaigns, social media content, influencer marketing ideas, SEO recommendations, and website improvements.\nBuilt and managed a Shopify store prototype and organized product information using Google Merchant Center best practices.\nUsed GA4 and Looker Studio to analyze customer behavior, track marketing performance, create dashboards, and develop data-driven recommendations.\n\n\n\n\nE-Commerce Livestream Host, OnPoint\nHo Chi Minh city, Vietnam | 2023-2024\n\nHosted e-commerce livestreams for international brands across Shopee, Lazada, TikTok Shop, and other e-commerce platforms.\n\n\n\nGenerated up to $8,000 in revenue per livestream session.\nCreated short-form promotional content for TikTok and other social media channels.\nResponded to customers and encouraged real-time audience interaction.\n\n\n\n\nMarketing Intern, Van Lang Culture JSC\nHo Chi Minh city, Vietnam | 2023\n\nSupported the planning and coordination of promotional events.\nCreated marketing content for social media and digital campaigns.\nManaged product information and promotional content across e-commerce platforms.\n\n\n\n\nLanguages\n\nVietnamese (Native)\nEnglish\nCantonese\nMandarin Chinese"
-  },
-  {
-    "objectID": "projects/marketing-analytics/amazon-forecast.html#project-overview",
-    "href": "projects/marketing-analytics/amazon-forecast.html#project-overview",
-    "title": "Amazon Weekly Revenue Forecasting",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis group project examined how historical Amazon transaction data could be used to forecast weekly revenue. The original order-level data was aggregated into weekly totals, creating a time series that could support an 8- to 12-week business forecast.\nMy primary contributions included developing the forecasting methodology, writing the R code, comparing candidate models, and interpreting the forecast results."
-  },
-  {
-    "objectID": "projects/marketing-analytics/amazon-forecast.html#analytical-approach",
-    "href": "projects/marketing-analytics/amazon-forecast.html#analytical-approach",
-    "title": "Amazon Weekly Revenue Forecasting",
-    "section": "Analytical Approach",
-    "text": "Analytical Approach\nWe compared two forecasting methods:\n\nExponential smoothing, or ETS\nTime-series regression with pricing and customer-feedback predictors\n\nThe final 12 weeks of data were reserved as a test set. Model performance was evaluated using RMSE and MAPE so that the forecasts could be compared on unseen data."
-  },
-  {
-    "objectID": "projects/marketing-analytics/amazon-forecast.html#key-findings",
-    "href": "projects/marketing-analytics/amazon-forecast.html#key-findings",
-    "title": "Amazon Weekly Revenue Forecasting",
-    "section": "Key Findings",
-    "text": "Key Findings\nThe time-series regression model performed better than the ETS model:\n\nRegression MAPE: 3.34%\nETS MAPE: 6.60%\nRegression RMSE: 12,100\nETS RMSE: 22,906\n\nWeekly revenue was relatively stable, although short-term fluctuations were present. Review count was the most useful predictor in the regression model, while discount percentage and customer rating were not statistically significant."
-  },
-  {
-    "objectID": "projects/marketing-analytics/amazon-forecast.html#business-value",
-    "href": "projects/marketing-analytics/amazon-forecast.html#business-value",
-    "title": "Amazon Weekly Revenue Forecasting",
-    "section": "Business Value",
-    "text": "Business Value\nThe selected model could support short-term inventory planning, revenue targets, budget allocation, and cash-flow decisions. The findings also showed that businesses should validate discount strategies instead of assuming that greater discounting will automatically increase revenue."
-  },
-  {
-    "objectID": "projects/marketing-analytics/amazon-forecast.html#tools-and-skills",
-    "href": "projects/marketing-analytics/amazon-forecast.html#tools-and-skills",
-    "title": "Amazon Weekly Revenue Forecasting",
-    "section": "Tools and Skills",
-    "text": "Tools and Skills\n\nR and RStudio\nfpp3\nData aggregation\nTime-series regression\nExponential smoothing\nForecast evaluation\nBusiness recommendations"
-  },
-  {
-    "objectID": "projects/marketing-analytics/demographic-conversion.html#project-overview",
-    "href": "projects/marketing-analytics/demographic-conversion.html#project-overview",
-    "title": "Customer Demographics and Conversion",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis analysis was my assigned analytics objective within a digital marketing campaign group project. I examined whether age, gender, and income were associated with customer conversion and whether these variables could support customer targeting.\nThe dataset included 8,000 customer records and a binary conversion outcome."
-  },
-  {
-    "objectID": "projects/marketing-analytics/demographic-conversion.html#analytical-approach",
-    "href": "projects/marketing-analytics/demographic-conversion.html#analytical-approach",
-    "title": "Customer Demographics and Conversion",
-    "section": "Analytical Approach",
-    "text": "Analytical Approach\nI used exploratory visualizations, logistic regression, and a random forest model. Because approximately 88% of customers converted, accuracy alone could provide a misleading picture of model performance.\nThe analysis therefore emphasized ROC AUC, balanced accuracy, sensitivity, and specificity."
-  },
-  {
-    "objectID": "projects/marketing-analytics/demographic-conversion.html#key-findings",
-    "href": "projects/marketing-analytics/demographic-conversion.html#key-findings",
-    "title": "Customer Demographics and Conversion",
-    "section": "Key Findings",
-    "text": "Key Findings\nAge, gender, and income showed substantial overlap between converters and non-converters. The better-performing demographic model produced:\n\nROC AUC: 0.539\nBalanced accuracy: 0.501\n\nThese results were close to chance-level performance, showing that demographic variables alone were not sufficient for identifying customers who were likely to convert."
-  },
-  {
-    "objectID": "projects/marketing-analytics/demographic-conversion.html#business-value",
-    "href": "projects/marketing-analytics/demographic-conversion.html#business-value",
-    "title": "Customer Demographics and Conversion",
-    "section": "Business Value",
-    "text": "Business Value\nThe findings suggest that marketers should prioritize behavioral and engagement data when developing targeting strategies. Demographic information may still be useful for audience description, segmentation, and fairness checks, but it should not be treated as the primary source of conversion predictions."
-  },
-  {
-    "objectID": "projects/marketing-analytics/demographic-conversion.html#tools-and-skills",
-    "href": "projects/marketing-analytics/demographic-conversion.html#tools-and-skills",
-    "title": "Customer Demographics and Conversion",
-    "section": "Tools and Skills",
-    "text": "Tools and Skills\n\nR and RStudio\ntidyverse\ntidymodels\nLogistic regression\nRandom forest\nCross-validation\nModel evaluation"
-  },
-  {
-    "objectID": "projects/bigquery-project.html#project-overview",
-    "href": "projects/bigquery-project.html#project-overview",
-    "title": "Introduction to BigQuery",
-    "section": "Project Overview",
-    "text": "Project Overview\nThis project introduced me to writing SQL queries in Google BigQuery and interpreting query results."
-  },
-  {
-    "objectID": "resume/Resume.html",
-    "href": "resume/Resume.html",
-    "title": "Professional Summary",
-    "section": "",
-    "text": "Professional Summary\nMotivated and detail-oriented marketing and analytics professional with a strong background in data interpretation, campaign strategy, and digital tools. Skilled in turning insights into action and communicating value across business teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, Quarto, CMS, Google Analytics, etc.\n\n\n\nEducation\n\n\n# A tibble: 2 × 5\n  what                     when                            with      where why  \n  &lt;chr&gt;                    &lt;chr&gt;                           &lt;chr&gt;     &lt;chr&gt; &lt;lis&gt;\n1 Master of [Your Field]   20XX – Expected Graduation 20XX [Your Sc… [You… &lt;chr&gt;\n2 Bachelor of [Your Field] 20XX – 20XX                     [Your Sc… [You… &lt;chr&gt;\n\n\n\n\nWork Experience\n\n\n# A tibble: 2 × 5\n  what      when                    with                         where why   \n  &lt;chr&gt;     &lt;chr&gt;                   &lt;chr&gt;                        &lt;chr&gt; &lt;list&gt;\n1 Job Title Month YYYY – Month YYYY Company or Organization Name &lt;NA&gt;  &lt;list&gt;\n2 Job Title Month YYYY – Month YYYY Another Company or Team      &lt;NA&gt;  &lt;list&gt;"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Hi 👋 I’m Grace Sen",
-    "section": "About Me",
-    "text": "About Me\nI am currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona and expect to graduate in 2027. I also hold a B.A. in International Relations from Saigon University in Vietnam.\nMy experience includes:\n\nDigital marketing\nE-commerce\nSocial media marketing\nMarketing research\nData analysis\n\nI have worked with tools such as GA4, Looker Studio, R, Quarto, SQL, Qualtrics, Shopify, and SEMrush."
-  },
-  {
-    "objectID": "index.html#lets-connect",
-    "href": "index.html#lets-connect",
-    "title": "Hi 👋 I’m Grace Sen",
-    "section": "Let’s Connect!",
-    "text": "Let’s Connect!\nYou can email me or connect on LinkedIn."
-  },
-  {
-    "objectID": "contact-us/contact-us.html",
-    "href": "contact-us/contact-us.html",
-    "title": "Contact Us",
-    "section": "",
-    "text": "Template"
-  },
-  {
-    "objectID": "strategic-marketing.html#project-title-1-strategic-campaign-planning",
-    "href": "strategic-marketing.html#project-title-1-strategic-campaign-planning",
-    "title": "Strategic Marketing",
-    "section": "[Project Title 1: Strategic Campaign Planning]",
-    "text": "[Project Title 1: Strategic Campaign Planning]\nIn this project, I led the development of a comprehensive marketing campaign for [product, service, or initiative]. From audience segmentation to messaging strategy, I managed the full lifecycle of the campaign, aligning it with business objectives and measurable KPIs.\nSkills Demonstrated:\n\nMarketing Strategy: Defined objectives and tactics for maximum impact.\nTeam Coordination: Oversaw collaboration across creative, data, and channel teams.\nPerformance Tracking: Implemented real-time metrics and post-campaign analysis.\nBrand Positioning: Ensured consistency across all touchpoints."
-  },
-  {
-    "objectID": "strategic-marketing.html#project-title-2-brand-audit-positioning",
-    "href": "strategic-marketing.html#project-title-2-brand-audit-positioning",
-    "title": "Strategic Marketing",
-    "section": "[Project Title 2: Brand Audit & Positioning]",
-    "text": "[Project Title 2: Brand Audit & Positioning]\nThis initiative involved conducting a full brand audit for [organization or brand], evaluating its current market perception, competitive landscape, and customer engagement. I synthesized insights into a refreshed brand strategy and visual identity recommendations.\nSkills Demonstrated:\n\nBrand Analysis: Audited messaging, tone, and visual identity.\nCompetitive Benchmarking: Evaluated brand positioning within the market.\nStrategic Communication: Developed new value propositions and storytelling elements.\nStakeholder Presentation: Delivered recommendations to senior leadership."
-  },
-  {
-    "objectID": "strategic-marketing.html#project-title-3-product-launch-go-to-market-plan",
-    "href": "strategic-marketing.html#project-title-3-product-launch-go-to-market-plan",
-    "title": "Strategic Marketing",
-    "section": "[Project Title 3: Product Launch Go-to-Market Plan]",
-    "text": "[Project Title 3: Product Launch Go-to-Market Plan]\nFor the release of [new product/service], I created a go-to-market (GTM) strategy from scratch. This included customer journey mapping, channel mix planning, and launch timeline coordination.\nSkills Demonstrated:\n\nGo-to-Market Strategy: Developed a clear launch roadmap aligned with buyer needs.\nIntegrated Marketing: Orchestrated email, paid ads, social, and on-site promotions.\nBudget Management: Allocated resources efficiently across tactics.\nLaunch Optimization: Tracked performance and refined tactics in real time.\n\nBelow is an embedded demonstration of the interactive report:"
-  },
-  {
-    "objectID": "strategic-marketing.html#project-title-4-client-consulting-campaign-optimization",
-    "href": "strategic-marketing.html#project-title-4-client-consulting-campaign-optimization",
-    "title": "Strategic Marketing",
-    "section": "[Project Title 4: Client Consulting & Campaign Optimization]",
-    "text": "[Project Title 4: Client Consulting & Campaign Optimization]\nI collaborated with a client to assess and optimize their existing marketing efforts. Through audits, persona development, and campaign refinement, I helped improve ROI and audience engagement.\nSkills Demonstrated:\n\nClient Consulting: Provided clear insights and strategic guidance.\nPersona Development: Built target personas to guide messaging.\nCampaign Optimization: Identified and addressed areas of underperformance.\nData-Driven Adjustments: Leveraged analytics to refine tactics."
-  },
-  {
-    "objectID": "strategic-marketing.html#e-commerce-livestream-host-onpoint",
-    "href": "strategic-marketing.html#e-commerce-livestream-host-onpoint",
-    "title": "Digital Marketing",
-    "section": "E-Commerce Livestream Host — OnPoint",
-    "text": "E-Commerce Livestream Host — OnPoint\n\n\nI hosted livestream shopping sessions on Shopee, Lazada, and TikTok Shop. I presented products, communicated promotional offers, and answered customer questions in real time. Some sessions generated up to approximately $8,000 in revenue.\nSkills: Livestream marketing, customer engagement, social content, product presentation, and e-commerce."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Hi 👋 I’m Grace Sen",
-    "section": "",
-    "text": "I enjoy using data and digital tools to understand customer behavior, evaluate marketing performance, and develop practical recommendations.\nI look beyond the numbers to understand the story behind them and communicate insights in a clear, useful way."
-  },
-  {
-    "objectID": "presentation.html",
-    "href": "presentation.html",
-    "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "",
-    "text": "Grace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
+    "text": "This project examines how Avenue Shabu can use customer and marketing data to support sales growth and improve marketing decisions."
   },
   {
     "objectID": "presentation.html#my-professional-portfolio",
@@ -420,6 +308,125 @@
     "text": "Thank You\nThank you for reviewing my portfolio.\nI am interested in opportunities related to digital marketing, marketing analytics, and customer insights.\nVisit my portfolio\nContact me\nLinkedIn"
   },
   {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Résumé",
+    "section": "",
+    "text": "View or download my PDF résumé\n\nProfessional Summary\nDigital marketing graduate student with experience in e-commerce, content creation, and marketing analytics. Skilled in GA4, Looker Studio, Shopify, and R, with a strong interest in data-driven marketing, customer insights, and dashboard development.\n\n\nTechnical Skills\n\nMarketing Analytics: GA4, Looker Studio, campaign-performance analysis\nData Analysis: R, RStudio, data wrangling, and data visualization\nE-Commerce: Shopify and Google Merchant Center\nDigital Marketing: SEO, email marketing, social media marketing, influencer marketing, and content marketing\nMarketing Strategy: Campaign planning and data-driven recommendations\nContent and Communication: Content creation, presentations, livestream hosting, and audience engagement\nAdditional Tools: PowerPoint, Canva, and basic Adobe Photoshop\n\n\n\nEducation\n\n\n\n\n\n\n\n\n\nDegree\nYear\nField\nInstitution\n\n\n\n\nMaster of Science in Digital Marketing\n2025-Expected 2027\nDigital Marketing\nCalifornia State Polytechnic University, Pomona\n\n\nBachelor’s Degree in International Relations\n2019-2023\nInternational Relations\nSaigon University, Vietnam\n\n\n\n\n\nWork Experience\n\nDigital Marketing Micro-Internships\nWellness Ranch Therapy and CPP Farm Store\n\nDeveloped digital marketing strategies, email campaigns, social media content, influencer marketing ideas, SEO recommendations, and website improvements.\nBuilt and managed a Shopify store prototype and organized product information using Google Merchant Center best practices.\nUsed GA4 and Looker Studio to analyze customer behavior, track marketing performance, create dashboards, and develop data-driven recommendations.\n\n\n\n\nE-Commerce Livestream Host, OnPoint\nHo Chi Minh city, Vietnam | 2023-2024\n\nHosted e-commerce livestreams for international brands across Shopee, Lazada, TikTok Shop, and other e-commerce platforms.\n\n\n\nGenerated up to $8,000 in revenue per livestream session.\nCreated short-form promotional content for TikTok and other social media channels.\nResponded to customers and encouraged real-time audience interaction.\n\n\n\n\nMarketing Intern, Van Lang Culture JSC\nHo Chi Minh city, Vietnam | 2023\n\nSupported the planning and coordination of promotional events.\nCreated marketing content for social media and digital campaigns.\nManaged product information and promotional content across e-commerce platforms.\n\n\n\n\nLanguages\n\nVietnamese (Native)\nEnglish\nCantonese\nMandarin Chinese"
+  },
+  {
+    "objectID": "projects/marketing-analytics/amazon-forecast.html",
+    "href": "projects/marketing-analytics/amazon-forecast.html",
+    "title": "Amazon Weekly Revenue Forecasting",
+    "section": "",
+    "text": "This group project examined how historical Amazon transaction data could be used to forecast weekly revenue. The original order-level data was aggregated into weekly totals, creating a time series that could support an 8- to 12-week business forecast.\nMy primary contributions included developing the forecasting methodology, writing the R code, comparing candidate models, and interpreting the forecast results."
+  },
+  {
+    "objectID": "projects/marketing-analytics/amazon-forecast.html#project-overview",
+    "href": "projects/marketing-analytics/amazon-forecast.html#project-overview",
+    "title": "Amazon Weekly Revenue Forecasting",
+    "section": "",
+    "text": "This group project examined how historical Amazon transaction data could be used to forecast weekly revenue. The original order-level data was aggregated into weekly totals, creating a time series that could support an 8- to 12-week business forecast.\nMy primary contributions included developing the forecasting methodology, writing the R code, comparing candidate models, and interpreting the forecast results."
+  },
+  {
+    "objectID": "projects/marketing-analytics/amazon-forecast.html#analytical-approach",
+    "href": "projects/marketing-analytics/amazon-forecast.html#analytical-approach",
+    "title": "Amazon Weekly Revenue Forecasting",
+    "section": "Analytical Approach",
+    "text": "Analytical Approach\nWe compared two forecasting methods:\n\nExponential smoothing, or ETS\nTime-series regression with pricing and customer-feedback predictors\n\nThe final 12 weeks of data were reserved as a test set. Model performance was evaluated using RMSE and MAPE so that the forecasts could be compared on unseen data."
+  },
+  {
+    "objectID": "projects/marketing-analytics/amazon-forecast.html#key-findings",
+    "href": "projects/marketing-analytics/amazon-forecast.html#key-findings",
+    "title": "Amazon Weekly Revenue Forecasting",
+    "section": "Key Findings",
+    "text": "Key Findings\nThe time-series regression model performed better than the ETS model:\n\nRegression MAPE: 3.34%\nETS MAPE: 6.60%\nRegression RMSE: 12,100\nETS RMSE: 22,906\n\nWeekly revenue was relatively stable, although short-term fluctuations were present. Review count was the most useful predictor in the regression model, while discount percentage and customer rating were not statistically significant."
+  },
+  {
+    "objectID": "projects/marketing-analytics/amazon-forecast.html#business-value",
+    "href": "projects/marketing-analytics/amazon-forecast.html#business-value",
+    "title": "Amazon Weekly Revenue Forecasting",
+    "section": "Business Value",
+    "text": "Business Value\nThe selected model could support short-term inventory planning, revenue targets, budget allocation, and cash-flow decisions. The findings also showed that businesses should validate discount strategies instead of assuming that greater discounting will automatically increase revenue."
+  },
+  {
+    "objectID": "projects/marketing-analytics/amazon-forecast.html#tools-and-skills",
+    "href": "projects/marketing-analytics/amazon-forecast.html#tools-and-skills",
+    "title": "Amazon Weekly Revenue Forecasting",
+    "section": "Tools and Skills",
+    "text": "Tools and Skills\n\nR and RStudio\nfpp3\nData aggregation\nTime-series regression\nExponential smoothing\nForecast evaluation\nBusiness recommendations"
+  },
+  {
+    "objectID": "projects/marketing-analytics/demographic-conversion.html",
+    "href": "projects/marketing-analytics/demographic-conversion.html",
+    "title": "Customer Demographics and Conversion",
+    "section": "",
+    "text": "This analysis was my assigned analytics objective within a digital marketing campaign group project. I examined whether age, gender, and income were associated with customer conversion and whether these variables could support customer targeting.\nThe dataset included 8,000 customer records and a binary conversion outcome."
+  },
+  {
+    "objectID": "projects/marketing-analytics/demographic-conversion.html#project-overview",
+    "href": "projects/marketing-analytics/demographic-conversion.html#project-overview",
+    "title": "Customer Demographics and Conversion",
+    "section": "",
+    "text": "This analysis was my assigned analytics objective within a digital marketing campaign group project. I examined whether age, gender, and income were associated with customer conversion and whether these variables could support customer targeting.\nThe dataset included 8,000 customer records and a binary conversion outcome."
+  },
+  {
+    "objectID": "projects/marketing-analytics/demographic-conversion.html#analytical-approach",
+    "href": "projects/marketing-analytics/demographic-conversion.html#analytical-approach",
+    "title": "Customer Demographics and Conversion",
+    "section": "Analytical Approach",
+    "text": "Analytical Approach\nI used exploratory visualizations, logistic regression, and a random forest model. Because approximately 88% of customers converted, accuracy alone could provide a misleading picture of model performance.\nThe analysis therefore emphasized ROC AUC, balanced accuracy, sensitivity, and specificity."
+  },
+  {
+    "objectID": "projects/marketing-analytics/demographic-conversion.html#key-findings",
+    "href": "projects/marketing-analytics/demographic-conversion.html#key-findings",
+    "title": "Customer Demographics and Conversion",
+    "section": "Key Findings",
+    "text": "Key Findings\nAge, gender, and income showed substantial overlap between converters and non-converters. The better-performing demographic model produced:\n\nROC AUC: 0.539\nBalanced accuracy: 0.501\n\nThese results were close to chance-level performance, showing that demographic variables alone were not sufficient for identifying customers who were likely to convert."
+  },
+  {
+    "objectID": "projects/marketing-analytics/demographic-conversion.html#business-value",
+    "href": "projects/marketing-analytics/demographic-conversion.html#business-value",
+    "title": "Customer Demographics and Conversion",
+    "section": "Business Value",
+    "text": "Business Value\nThe findings suggest that marketers should prioritize behavioral and engagement data when developing targeting strategies. Demographic information may still be useful for audience description, segmentation, and fairness checks, but it should not be treated as the primary source of conversion predictions."
+  },
+  {
+    "objectID": "projects/marketing-analytics/demographic-conversion.html#tools-and-skills",
+    "href": "projects/marketing-analytics/demographic-conversion.html#tools-and-skills",
+    "title": "Customer Demographics and Conversion",
+    "section": "Tools and Skills",
+    "text": "Tools and Skills\n\nR and RStudio\ntidyverse\ntidymodels\nLogistic regression\nRandom forest\nCross-validation\nModel evaluation"
+  },
+  {
+    "objectID": "projects/bigquery-project.html",
+    "href": "projects/bigquery-project.html",
+    "title": "Introduction to BigQuery",
+    "section": "",
+    "text": "This project introduced me to writing SQL queries in Google BigQuery and interpreting query results."
+  },
+  {
+    "objectID": "projects/bigquery-project.html#project-overview",
+    "href": "projects/bigquery-project.html#project-overview",
+    "title": "Introduction to BigQuery",
+    "section": "",
+    "text": "This project introduced me to writing SQL queries in Google BigQuery and interpreting query results."
+  },
+  {
+    "objectID": "resume/Resume.html",
+    "href": "resume/Resume.html",
+    "title": "Professional Summary",
+    "section": "",
+    "text": "Professional Summary\nMotivated and detail-oriented marketing and analytics professional with a strong background in data interpretation, campaign strategy, and digital tools. Skilled in turning insights into action and communicating value across business teams.\n\n\nTechnical Skills\n\nProgramming Languages: R, Python, SQL, etc.\n\nWeb Technologies: HTML, CSS/SCSS, Quarto, CMS, Google Analytics, etc.\n\n\n\nEducation\n\n\n# A tibble: 2 × 5\n  what                     when                            with      where why  \n  &lt;chr&gt;                    &lt;chr&gt;                           &lt;chr&gt;     &lt;chr&gt; &lt;lis&gt;\n1 Master of [Your Field]   20XX – Expected Graduation 20XX [Your Sc… [You… &lt;chr&gt;\n2 Bachelor of [Your Field] 20XX – 20XX                     [Your Sc… [You… &lt;chr&gt;\n\n\n\n\nWork Experience\n\n\n# A tibble: 2 × 5\n  what      when                    with                         where why   \n  &lt;chr&gt;     &lt;chr&gt;                   &lt;chr&gt;                        &lt;chr&gt; &lt;list&gt;\n1 Job Title Month YYYY – Month YYYY Company or Organization Name &lt;NA&gt;  &lt;list&gt;\n2 Job Title Month YYYY – Month YYYY Another Company or Team      &lt;NA&gt;  &lt;list&gt;"
+  },
+  {
+    "objectID": "website-traffic-codebook.html",
+    "href": "website-traffic-codebook.html",
+    "title": "Website Traffic Analytics Codebook",
+    "section": "",
+    "text": "Purpose\nThis codebook defines the fields and metrics used in the Website Traffic Analytics report.\n\n\nData Source\nThe data comes from Google Analytics 4 for:\nGrace Sen Portfolio\n\n\nField Definitions\n\n\n\n\n\n\n\n\n\nField\nDefinition\nSource\nCaveat\n\n\n\n\nDate\nDate associated with the traffic record\nGA4\nUses the GA4 property time zone\n\n\nUsers\nNumber of users who visited the website\nGA4\nMay be affected by consent settings\n\n\nSessions\nNumber of visits to the website\nGA4\nOne user may have multiple sessions\n\n\nEngaged sessions\nSessions with meaningful engagement\nGA4\nBased on GA4 engagement rules\n\n\nEngagement rate\nEngaged sessions divided by total sessions\nGA4\nThis is not a conversion rate\n\n\nPage path\nPage URL visited by the user\nGA4\nQuery parameters may create separate paths\n\n\nPage views\nNumber of page-view events\nGA4\nRepeated views are counted\n\n\nSession source\nSource that brought the visitor\nGA4\nMissing tracking information may appear as direct\n\n\nSession medium\nMedium associated with the session\nGA4\nUTM tagging affects this field\n\n\nDevice category\nDesktop, mobile, or tablet\nGA4\nBased on detected device information\n\n\nEvent count\nTotal number of tracked events\nGA4\nDepends on the tracking setup\n\n\n\n\n\nMetric Notes\nThe results should be interpreted as an initial website baseline. Because the website is new, the number of visitors may be limited. Self-visits, privacy settings, and consent choices may also affect the reported values."
+  },
+  {
     "objectID": "website-traffic-analytics.html",
     "href": "website-traffic-analytics.html",
     "title": "Website Traffic Analytics",
@@ -427,10 +434,10 @@
     "text": "Overview\nThis report analyzes traffic to my professional portfolio website using Google Analytics 4 (GA4).\nThe purpose is to understand how visitors find the website, which pages they view, and how they engage with the content.\n\n\nData Source\n\nWebsite: https://gracesenportfolio.netlify.app/\nData source: Google Analytics 4\nAnalysis period: [Enter start date] to [Enter end date]\nDate accessed: [Enter access date]\n\n\n\nKey Metrics\n\n\n\nMetric\nValue\n\n\n\n\nUsers\n[Enter value]\n\n\nSessions\n[Enter value]\n\n\nEngaged sessions\n[Enter value]\n\n\nEngagement rate\n[Enter value]\n\n\nPage views\n[Enter value]\n\n\n\n\n\nTraffic Sources\nThe main traffic sources during the analysis period were:\n\n[Source 1]\n[Source 2]\n[Source 3]\n\n\n\nMost Visited Pages\nThe most visited pages were:\n\n[Page 1]\n[Page 2]\n[Page 3]\n\n\n\nDevice Usage\nMost visitors accessed the website using:\n\n[Desktop/mobile/tablet]\n[Percentage if available]\n\n\n\nFindings\nThe initial results suggest that [write one or two observations based on your GA4 results].\n\n\nRecommendations\nBased on the initial traffic data, I recommend:\n\nMaking the résumé link easy to find.\nAdding stronger links between project pages.\nImproving the mobile experience.\nContinuing to collect data before making long-term conclusions.\n\n\n\nLimitations\nThis is an initial analysis based on a limited data-collection period. The results may change as more people visit the website. Self-visits and the small number of users may also affect the findings."
   },
   {
-    "objectID": "website-traffic-codebook.qmd.html",
-    "href": "website-traffic-codebook.qmd.html",
-    "title": "Website Traffic Analytics Codebook",
+    "objectID": "contact-us/contact-us.html",
+    "href": "contact-us/contact-us.html",
+    "title": "Contact Us",
     "section": "",
-    "text": "Purpose\nThis codebook defines the fields and metrics used in the Website Traffic Analytics report.\n\n\nData Source\nThe data comes from Google Analytics 4 for:\nGrace Sen Portfolio\n\n\nField Definitions\n\n\n\n\n\n\n\n\n\nField\nDefinition\nSource\nCaveat\n\n\n\n\nDate\nDate associated with the traffic record\nGA4\nUses the GA4 property time zone\n\n\nUsers\nNumber of users who visited the website\nGA4\nMay be affected by consent settings\n\n\nSessions\nNumber of visits to the website\nGA4\nOne user may have multiple sessions\n\n\nEngaged sessions\nSessions with meaningful engagement\nGA4\nBased on GA4 engagement rules\n\n\nEngagement rate\nEngaged sessions divided by total sessions\nGA4\nThis is not a conversion rate\n\n\nPage path\nPage URL visited by the user\nGA4\nQuery parameters may create separate paths\n\n\nPage views\nNumber of page-view events\nGA4\nRepeated views are counted\n\n\nSession source\nSource that brought the visitor\nGA4\nMissing tracking information may appear as direct\n\n\nSession medium\nMedium associated with the session\nGA4\nUTM tagging affects this field\n\n\nDevice category\nDesktop, mobile, or tablet\nGA4\nBased on detected device information\n\n\nEvent count\nTotal number of tracked events\nGA4\nDepends on the tracking setup\n\n\n\n\n\nMetric Notes\nThe results should be interpreted as an initial website baseline. Because the website is new, the number of visitors may be limited. Self-visits, privacy settings, and consent choices may also affect the reported values."
+    "text": "Template"
   }
 ]

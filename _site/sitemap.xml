@@ -1,27 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://gracesenportfolio.netlify.app/index.html</loc>
-    <lastmod>2026-12-11T05:06:36.216Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gracesenportfolio.netlify.app/presentation.html</loc>
-    <lastmod>2026-12-11T02:13:10.849Z</lastmod>
-  </url>
-  <url>
     <loc>https://gracesenportfolio.netlify.app/marketing-analytics.html</loc>
     <lastmod>2026-10-28T06:40:44.108Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/contact-us/thank-you.html</loc>
+    <lastmod>2026-10-26T21:05:19.026Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/index.html</loc>
+    <lastmod>2026-12-11T05:06:36.216Z</lastmod>
   </url>
   <url>
     <loc>https://gracesenportfolio.netlify.app/strategic-marketing.html</loc>
     <lastmod>2026-10-28T07:05:43.094Z</lastmod>
   </url>
   <url>
+    <loc>https://gracesenportfolio.netlify.app/projects/qualtrics-project.html</loc>
+    <lastmod>2026-10-25T20:32:39.770Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/projects/marketing-analytics/marketing-dashboard.html</loc>
+    <lastmod>2026-10-28T05:03:36.618Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/projects/marketing-analytics/conversion-modeling.html</loc>
+    <lastmod>2026-10-28T05:34:47.341Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/projects/cep-project.html</loc>
+    <lastmod>2026-10-25T20:33:00.939Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/presentation.html</loc>
+    <lastmod>2026-12-11T02:13:10.849Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/resume.html</loc>
+    <lastmod>2026-10-28T06:21:42.728Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/projects/marketing-analytics/amazon-forecast.html</loc>
+    <lastmod>2026-10-28T05:01:46.836Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/projects/marketing-analytics/demographic-conversion.html</loc>
+    <lastmod>2026-10-28T05:03:08.067Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/projects/bigquery-project.html</loc>
+    <lastmod>2026-10-25T20:32:50.616Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/resume/Resume.html</loc>
+    <lastmod>2026-10-26T21:05:19.042Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gracesenportfolio.netlify.app/website-traffic-codebook.html</loc>
+    <lastmod>2026-12-11T05:16:04.966Z</lastmod>
+  </url>
+  <url>
     <loc>https://gracesenportfolio.netlify.app/website-traffic-analytics.html</loc>
     <lastmod>2026-12-11T04:57:02.084Z</lastmod>
   </url>
   <url>
-    <loc>https://gracesenportfolio.netlify.app/website-traffic-codebook.qmd.html</loc>
-    <lastmod>2026-12-11T05:16:04.966Z</lastmod>
+    <loc>https://gracesenportfolio.netlify.app/contact-us/contact-us.html</loc>
+    <lastmod>2026-10-26T21:05:19.026Z</lastmod>
   </url>
 </urlset>
