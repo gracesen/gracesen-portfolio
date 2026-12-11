@@ -1,0 +1,247 @@
+---
+title: "Grace Sen | Digital Marketing Portfolio"
+author: "Grace Sen"
+format:
+  revealjs:
+    theme: [default, presentation.scss]
+    slide-number: true
+    transition: fade
+    width: 1600
+    height: 900
+    footer: "Grace Sen | Digital Marketing Portfolio"
+---
+
+## My Professional Portfolio
+
+### Digital Marketing and Marketing Analytics
+
+Grace Sen
+
+M.S. Digital Marketing\
+Cal Poly Pomona
+
+[View my portfolio](https://gracesenportfolio.netlify.app/)
+
+------------------------------------------------------------------------
+
+## Project Purpose
+
+This portfolio was created to present my background and project experience to:
+
+- Employers and recruiters
+- Digital marketing teams
+- Marketing analytics teams
+- Small-business clients
+
+The website brings together my marketing, analytics, research, and e-commerce experience in one place.
+
+------------------------------------------------------------------------
+
+## My Career Focus
+
+I am interested in roles related to:
+
+- Digital marketing
+- Marketing analytics
+- Customer insights
+- Marketing performance measurement
+- E-commerce and campaign analysis
+
+My goal is to connect customer behavior and marketing data to practical business recommendations.
+
+------------------------------------------------------------------------
+
+## Website Structure
+
+The portfolio includes:
+
+- Home page
+- Digital Marketing projects
+- Marketing Analytics projects
+- Résumé
+- Website Traffic Analytics
+- RevealJS presentation
+
+The navigation is designed so visitors can quickly find my background, skills, work samples, and contact information.
+
+------------------------------------------------------------------------
+
+## Design Philosophy
+
+The website uses a simple and professional visual style.
+
+- Dusty rose and cocoa color palette
+- Consistent typography
+- Clear headings and navigation
+- Short project summaries
+- Visual examples for selected projects
+- Responsive layout for different screen sizes
+
+The goal is to make the website professional while still showing my personal style.
+
+------------------------------------------------------------------------
+
+## Digital Marketing Experience
+
+My digital marketing work includes:
+
+- Avenue Shabu client project
+- CPP Farm Store e-commerce project
+- Wellness Ranch Therapy
+- OnPoint e-commerce livestreams
+- Van Lang Culture JSC
+
+These projects include experience with content strategy, social media, e-commerce, promotions, email marketing, SEO, and customer engagement.
+
+------------------------------------------------------------------------
+
+## Digital Marketing Project Example
+
+::::: columns
+::: {.column width="45%"}
+![](images/digital-marketing/avenue-shabu.png){fig-alt="Avenue Shabu marketing project"}
+:::
+
+::: {.column width="55%"}
+### Avenue Shabu
+
+For this client project, I examined marketing performance and promotional activity.
+
+My work focused on:
+
+- Promotion analysis
+- Sales and cost comparison
+- KPI development
+- Contribution margin
+- Marketing performance recommendations
+
+This project helped me connect marketing activities to business outcomes.
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## Marketing Analytics Experience
+
+My analytics projects demonstrate experience with:
+
+- Revenue forecasting
+- Customer conversion analysis
+- Demographic analysis
+- Dashboard development
+- Data visualization
+- Business recommendations
+
+Tools used include:
+
+**R, SQL, GA4, BigQuery, Looker Studio, Qualtrics, Quarto, and Excel**
+
+------------------------------------------------------------------------
+
+## Analytics Project Examples
+
+::::: columns
+::: {.column width="50%"}
+### Revenue Forecasting
+
+![](images/projects/amazon-forecast.png){fig-alt="Amazon weekly revenue forecasting project"}
+
+Used historical sales data to examine revenue patterns and support planning decisions.
+:::
+
+::: {.column width="50%"}
+### Customer Conversion
+
+![](images/projects/conversion-modeling.png){fig-alt="Customer conversion modeling project"}
+
+Analyzed customer characteristics and conversion behavior to identify useful marketing insights.
+:::
+:::::
+
+------------------------------------------------------------------------
+
+## Website Traffic Analytics
+
+The Website Traffic Analytics page evaluates how visitors use my portfolio.
+
+The analysis focuses on:
+
+- Users and sessions
+- Engaged sessions
+- Engagement rate
+- Traffic sources
+- Top pages
+- Device categories
+- Visitor behavior
+
+The report also explains the data source, date range, metric definitions, and limitations.
+
+------------------------------------------------------------------------
+
+## Website Traffic Findings
+
+Replace this text with your actual GA4 results:
+
+- The website received **\[number\] users** during the analysis period.
+- The most visited page was **\[page name\]**.
+- The main traffic source was **\[source or medium\]**.
+- Most visitors used **\[desktop/mobile\]** devices.
+- The page with the strongest engagement was **\[page name\]**.
+
+These findings can help guide future content and website improvements.
+
+------------------------------------------------------------------------
+
+## Website Recommendations
+
+Based on the traffic analysis, I recommend:
+
+- Making the résumé link easy to find
+- Adding stronger contact calls to action
+- Improving internal links between projects
+- Continuing to optimize the mobile layout
+- Using descriptive page titles and image alt text
+- Collecting more data before making long-term conclusions
+
+------------------------------------------------------------------------
+
+## Technical Implementation
+
+The portfolio was created using:
+
+- Quarto
+- Markdown and QMD files
+- HTML
+- SCSS
+- GitHub
+- Netlify
+- GA4
+
+The project is reproducible because the website content, styling, and report files are stored in the GitHub repository.
+
+------------------------------------------------------------------------
+
+## What This Portfolio Demonstrates
+
+This portfolio shows my ability to:
+
+- Plan and organize a professional website
+- Communicate marketing experience clearly
+- Analyze marketing and customer data
+- Create visual reports and presentations
+- Use digital marketing and analytics tools
+- Translate analysis into business recommendations
+
+------------------------------------------------------------------------
+
+## Thank You
+
+Thank you for reviewing my portfolio.
+
+I am interested in opportunities related to digital marketing, marketing analytics, and customer insights.
+
+[Visit my portfolio](https://gracesenportfolio.netlify.app/)
+
+[Contact me](mailto:lsen@cpp.edu)
+
+[LinkedIn](https://www.linkedin.com/in/your-profile)
