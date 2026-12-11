@@ -5,6 +5,7 @@ website:
   title: "Grace Sen"
   site-url: "https://gracesenportfolio.netlify.app/"
   description: "Grace Sen's digital marketing and marketing analytics portfolio."
+
   navbar:
     left:
       - text: "Home"
@@ -29,11 +30,8 @@ website:
           - text: "Codebook"
             href: website-traffic-codebook.qmd
 
-
 format:
   html:
     theme: [flatly, theme.scss]
     toc: true
-    include-in-header: includes/gtm-head.html      # Injects GTM script into <head>
-    include-before-body: includes/gtm-body.html    # Injects GTM noscript immediately after <body> opens
-
+    include-in-header: includes/ga4.html
