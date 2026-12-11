@@ -1,5 +1,5 @@
 ---
-title: "Hi! I'm Grace Sen"
+title: "Hi 👋 I'm Grace Sen"
 ---
 
 ::::: columns
@@ -8,9 +8,9 @@ title: "Hi! I'm Grace Sen"
 :::
 
 ::: {.column width="150%" style="padding-left: 5rem;"}
-*I enjoy using data and digital tools to understand customer behavior, evaluate marketing performance, and develop practical marketing recommendations.*
+*I enjoy using data and digital tools to understand customer behavior, evaluate marketing performance, and develop practical recommendations.*
 
-*I approach each project by looking for the story behind the numbers and presenting it in a clear, useful way.*
+*I look beyond the numbers to understand the story behind them and communicate insights in a clear, useful way.*
 :::
 :::::
 
@@ -32,10 +32,6 @@ My experience includes:
 
 I have worked with tools such as *GA4, Looker Studio, R, Quarto, SQL, Qualtrics, Shopify,* and *SEMrush.*
 
-## Let's Connect
+## Let's Connect!
 
 You can [email me](mailto:lsen@cpp.edu) or connect on [LinkedIn](https://www.linkedin.com/in/luong-le-phuong-sen-6883a5276/).
-
-------------------------------------------------------------------------
-
-*Welcome to my portfolio.*

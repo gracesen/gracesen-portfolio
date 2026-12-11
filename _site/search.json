@@ -247,16 +247,16 @@
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
-    "title": "Hi! I’m Grace Sen",
+    "title": "Hi 👋 I’m Grace Sen",
     "section": "About Me",
     "text": "About Me\nI am currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona and expect to graduate in 2027. I also hold a B.A. in International Relations from Saigon University in Vietnam.\nMy experience includes:\n\nDigital marketing\nE-commerce\nSocial media marketing\nMarketing research\nData analysis\n\nI have worked with tools such as GA4, Looker Studio, R, Quarto, SQL, Qualtrics, Shopify, and SEMrush."
   },
   {
     "objectID": "index.html#lets-connect",
     "href": "index.html#lets-connect",
-    "title": "Hi! I’m Grace Sen",
-    "section": "Let’s Connect",
-    "text": "Let’s Connect\nYou can email me or connect on LinkedIn.\n\nWelcome to my portfolio."
+    "title": "Hi 👋 I’m Grace Sen",
+    "section": "Let’s Connect!",
+    "text": "Let’s Connect!\nYou can email me or connect on LinkedIn."
   },
   {
     "objectID": "contact-us/contact-us.html",
@@ -303,9 +303,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Hi! I’m Grace Sen",
+    "title": "Hi 👋 I’m Grace Sen",
     "section": "",
-    "text": "I enjoy using data and digital tools to understand customer behavior, evaluate marketing performance, and develop practical marketing recommendations.\nI approach each project by looking for the story behind the numbers and presenting it in a clear, useful way."
+    "text": "I enjoy using data and digital tools to understand customer behavior, evaluate marketing performance, and develop practical recommendations.\nI look beyond the numbers to understand the story behind them and communicate insights in a clear, useful way."
   },
   {
     "objectID": "presentation.html",
@@ -318,8 +318,8 @@
     "objectID": "presentation.html#my-professional-portfolio",
     "href": "presentation.html#my-professional-portfolio",
     "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "",
-    "text": "Grace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
+    "section": "My Professional Portfolio",
+    "text": "My Professional Portfolio\nDigital Marketing and Marketing Analytics\nGrace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
   },
   {
     "objectID": "presentation.html#project-purpose",
@@ -361,7 +361,7 @@
     "href": "presentation.html#digital-marketing-project-example",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Digital Marketing Project Example",
-    "text": "Digital Marketing Project Example\n\n\n\n\n\nAvenue Shabu\nFor this client project, I examined marketing performance and promotional activity.\nMy work focused on:\n\nPromotion analysis\nSales and cost comparison\nKPI development\nContribution margin\nMarketing performance recommendations\n\nThis project helped me connect marketing activities to business outcomes."
+    "text": "Digital Marketing Project Example\n\n\n\n\nAvenue Shabu\nFor this client project, I examined marketing performance and promotional activity.\nMy work focused on:\n\nPromotion analysis\nSales and cost comparison\nKPI development\nContribution margin\nMarketing performance recommendations\n\nThis project helped me connect marketing activities to business outcomes."
   },
   {
     "objectID": "presentation.html#marketing-analytics-experience",
@@ -375,7 +375,7 @@
     "href": "presentation.html#analytics-project-examples",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Analytics Project Examples",
-    "text": "Analytics Project Examples\n\n\n\nRevenue Forecasting\n\nUsed historical sales data to examine revenue patterns and support planning decisions.\n\n\n\nCustomer Conversion\n\nAnalyzed customer characteristics and conversion behavior to identify useful marketing insights."
+    "text": "Analytics Project Examples\n\n\nRevenue Forecasting\n\nUsed historical sales data to examine revenue patterns and support planning decisions.\n\nCustomer Conversion\n\nAnalyzed customer characteristics and conversion behavior to identify useful marketing insights."
   },
   {
     "objectID": "presentation.html#website-traffic-analytics",
