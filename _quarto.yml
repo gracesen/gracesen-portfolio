@@ -8,8 +8,6 @@ website:
 
   navbar:
     left:
-      - text: "Home"
-        href: index.qmd
 
       - text: "Digital Marketing"
         href: strategic-marketing.qmd
