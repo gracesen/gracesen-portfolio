@@ -8,63 +8,83 @@ format:
 
 # Overview
 
-This report analyzes traffic to my professional portfolio website using Google Analytics 4 (GA4).
-
-The purpose is to understand how visitors find the website, which pages they view, and how they engage with the content.
+This report analyzes traffic to my professional portfolio website using Google Analytics 4 (GA4). The purpose is to understand how visitors find the website, which pages they view, and how they engage with the content.
 
 # Data Source
 
-- **Website:** <https://gracesenportfolio.netlify.app/>
+- **Website:** [Grace Sen Portfolio](https://gracesenportfolio.netlify.app/)
 - **Data source:** Google Analytics 4
-- **Analysis period:** \[Enter start date\] to \[Enter end date\]
-- **Date accessed:** \[Enter access date\]
+- **Analysis period:** November 13, 2026 to December 12, 2026
+- **Date accessed:** December 13, 2026
+
+The analysis is based on exported GA4 reports for traffic acquisition, pages and screens, and technology overview.
 
 # Key Metrics
 
-| Metric           |           Value |
-|------------------|----------------:|
-| Users            | \[Enter value\] |
-| Sessions         | \[Enter value\] |
-| Engaged sessions | \[Enter value\] |
-| Engagement rate  | \[Enter value\] |
-| Page views       | \[Enter value\] |
+| Metric           |  Value |
+|------------------|-------:|
+| Active users     |     11 |
+| Sessions         |     16 |
+| Engaged sessions |      7 |
+| Engagement rate  | 43.75% |
+| Page views       |     56 |
+
+# Looker Studio Dashboard
+
+The interactive dashboard below summarizes the website's GA4 traffic, page performance, traffic sources, and device usage.
+
+<iframe width="600" height="443" src="https://datastudio.google.com:/embed/reporting/71cfbe4b-6fef-4dee-aea7-070e77b372b8/page/WvUFG" frameborder="0" style="border:0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox">
+
+</iframe>
+
+[Open the dashboard in a new tab](https://datastudio.google.com/reporting/71cfbe4b-6fef-4dee-aea7-070e77b372b8)
 
 # Traffic Sources
 
-The main traffic sources during the analysis period were:
+The traffic acquisition export showed 16 sessions from the Direct channel. Seven of these sessions were engaged, resulting in a 43.75% engagement rate.
 
-- \[Source 1\]
-- \[Source 2\]
-- \[Source 3\]
+Because the exported traffic-source file only contained the Direct channel, a complete comparison among organic search, referral, social, and other channels was not possible during this reporting period.
 
 # Most Visited Pages
 
 The most visited pages were:
 
-1.  \[Page 1\]
-2.  \[Page 2\]
-3.  \[Page 3\]
+1.  Homepage (`/`) — 27 views
+2.  Website Traffic Codebook — 7 views
+3.  Marketing Analytics — 6 views
+4.  Strategic Marketing — 3 views
+5.  Website Traffic Analytics — 3 views
+
+The homepage received the most attention, accounting for almost half of the 56 total recorded page views.
 
 # Device Usage
 
-Most visitors accessed the website using:
+Most visitors accessed the website using mobile devices:
 
-- \[Desktop/mobile/tablet\]
-- \[Percentage if available\]
+- Mobile: 8 active users
+- Desktop: 3 active users
+
+Mobile users represented approximately 72.7% of active users, while desktop users represented approximately 27.3%.
 
 # Findings
 
-The initial results suggest that \[write one or two observations based on your GA4 results\].
+The homepage was the strongest entry point, with 27 views. This suggests that visitors were primarily starting from the main portfolio page before exploring other sections.
 
-# Recommendations
+The website also received more mobile than desktop users. Therefore, mobile layout, navigation, text size, and button visibility are especially important for the portfolio experience.
 
-Based on the initial traffic data, I recommend:
+The traffic-source export showed only Direct traffic. This may mean that visitors used a direct link, bookmark, or untagged link. It may also indicate that more data collection is needed before making conclusions about acquisition performance.
 
-- Making the résumé link easy to find.
-- Adding stronger links between project pages.
-- Improving the mobile experience.
-- Continuing to collect data before making long-term conclusions.
+The page data also included both `.html` and non-`.html` versions of some pages. This suggests that some internal links may use inconsistent URL formats and should be checked.
+
+# What I Would Improve
+
+Based on the initial traffic results, I would:
+
+- Make the résumé and project links easier to find.
+- Improve the mobile layout because most visitors used mobile devices.
+- Check the inconsistent `.html` and non-`.html` page URLs.
+- Add UTM links when sharing the portfolio on LinkedIn or in job applications.
 
 # Limitations
 
-This is an initial analysis based on a limited data-collection period. The results may change as more people visit the website. Self-visits and the small number of users may also affect the findings.
+This is an early analysis because GA4 was recently connected to the website. The results may change as more visitors use the site. The traffic-source export included only Direct traffic, and some visits may have been my own testing activity.
