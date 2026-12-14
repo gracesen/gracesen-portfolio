@@ -22,11 +22,7 @@ website:
         href: presentation.qmd
 
       - text: "Website Traffic"
-        menu:
-          - text: "Traffic Analytics"
-            href: website-traffic-analytics.qmd
-          - text: "Codebook"
-            href: website-traffic-codebook.qmd
+        href: website-traffic-analytics.qmd
 
 format:
   html:
