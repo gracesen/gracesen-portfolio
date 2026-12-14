@@ -1,0 +1,87 @@
+---
+title: "Digital Marketing"
+toc: true
+toc-depth: 2
+---
+
+This page features selected academic, client-based, and professional experiences in digital marketing, e-commerce, customer research, and content development.
+
+## Avenue Shabu Client Project
+
+::::: {.columns .project-section}
+::: {.column width="40%"}
+![](images/digital-marketing/avenue-shabu.png){.project-image fig-alt="Avenue Shabu client project"}
+:::
+
+::: {.column width="55%"}
+### Promotion and Marketing Performance
+
+As part of my Culminating Experience Project, I am working with Avenue Shabu to evaluate its marketing activities and identify opportunities to improve sales and profitability.
+
+My assigned area compares promotional and non-promotional periods using sales, marketing expenses, food costs, labor costs, and campaign information. The planned analysis includes promotional lift, contribution margin, and return on marketing investment.
+
+**Skills:** Client consulting, promotion analysis, KPI development, ROMI, and marketing performance measurement.
+:::
+:::::
+
+## CPP Farm Store Project
+
+::::: {.columns .project-section}
+::: {.column width="58%"}
+### E-Commerce and Digital Strategy
+
+This project focused on improving the Farm Store’s digital and e-commerce experience. I helped develop a Shopify prototype, organize product information, and explore how analytics could support marketing decisions.
+
+**Skills:** Shopify, Google Merchant Center, GA4, Looker Studio, e-commerce strategy, and customer journey analysis.
+:::
+
+::: {.column width="42%"}
+![](images/digital-marketing/cpp-farm-store.png){.project-image fig-alt="CPP Farm Store e-commerce project"}
+:::
+:::::
+
+## Wellness Ranch Therapy
+
+::::: {.columns .project-section}
+::: {.column width="42%"}
+![](images/digital-marketing/wellness-ranch.png){.project-image fig-alt="Wellness Ranch Therapy digital marketing project"}
+:::
+
+::: {.column width="58%"}
+I evaluated Wellness Ranch Therapy’s digital presence and developed recommendations to improve awareness, engagement, donations, and client growth.
+
+My work included social media performance analysis, audience segmentation, competitor research, email marketing, influencer partnerships, website improvements, and Facebook fundraising.
+
+**Skills:** Social media analytics, content strategy, email marketing, influencer marketing, competitive analysis, and website strategy.
+:::
+:::::
+
+# Work Experience
+
+## E-Commerce Livestream Host — OnPoint
+
+::::: {.columns .project-section}
+::: {.column width="58%"}
+I hosted livestream shopping sessions on Shopee, Lazada, and TikTok Shop. I presented products, communicated promotional offers, and answered customer questions in real time. Some sessions generated up to approximately \$8,000 in revenue.
+
+**Skills:** Livestream marketing, customer engagement, social content, product presentation, and e-commerce.
+:::
+
+::: {.column width="42%"}
+![](images/digital-marketing/onpoint-livestream.png){.project-image .livestream-image fig-alt="E-commerce livestream experience"}
+:::
+:::::
+
+## Marketing Intern — Van Lang Culture JSC
+
+::::: {.columns .project-section}
+::: {.column width="42%"}
+![](images/digital-marketing/van-lang-marketing.png){.project-image fig-alt="Marketing internship experience"}
+:::
+
+::: {.column width="58%"}
+I supported promotional events, social media content, and e-commerce marketing activities. My work included helping organize book promotions and environmental campaigns at colleges and universities, as well as managing product and promotional information across digital platforms.
+
+**Skills:** Event management, content creation, social media marketing, promotional support, and e-commerce.
+:::
+:::::

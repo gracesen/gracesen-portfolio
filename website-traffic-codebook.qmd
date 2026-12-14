@@ -1,0 +1,37 @@
+---
+title: "Website Traffic Analytics Codebook"
+author: "Grace Sen"
+format:
+  html:
+    toc: true
+---
+
+# Purpose
+
+This codebook defines the fields and metrics used in the Website Traffic Analytics report.
+
+# Data Source
+
+The data comes from Google Analytics 4 for:
+
+[Grace Sen Portfolio](https://gracesenportfolio.netlify.app/)
+
+# Field Definitions
+
+| Field | Definition | Source | Caveat |
+|------------------|------------------|------------------|------------------|
+| Date | Date associated with the traffic record | GA4 | Uses the GA4 property time zone |
+| Users | Number of users who visited the website | GA4 | May be affected by consent settings |
+| Sessions | Number of visits to the website | GA4 | One user may have multiple sessions |
+| Engaged sessions | Sessions with meaningful engagement | GA4 | Based on GA4 engagement rules |
+| Engagement rate | Engaged sessions divided by total sessions | GA4 | This is not a conversion rate |
+| Page path | Page URL visited by the user | GA4 | Query parameters may create separate paths |
+| Page views | Number of page-view events | GA4 | Repeated views are counted |
+| Session source | Source that brought the visitor | GA4 | Missing tracking information may appear as direct |
+| Session medium | Medium associated with the session | GA4 | UTM tagging affects this field |
+| Device category | Desktop, mobile, or tablet | GA4 | Based on detected device information |
+| Event count | Total number of tracked events | GA4 | Depends on the tracking setup |
+
+# Metric Notes
+
+The results should be interpreted as an initial website baseline. Because the website is new, the number of visitors may be limited. Self-visits, privacy settings, and consent choices may also affect the reported values.

@@ -1,0 +1,37 @@
+---
+title: "Hi 👋 I'm Grace Sen"
+---
+
+::::: columns
+::: {.column width="30%"}
+![](images/grace-photo.png){.profile-photo}
+:::
+
+::: {.column width="150%" style="padding-left: 5rem;"}
+*I enjoy using data and digital tools to understand customer behavior, evaluate marketing performance, and develop practical recommendations.*
+
+*I look beyond the numbers to understand the story behind them and communicate insights in a clear, useful way.*
+:::
+:::::
+
+## About Me
+
+I am currently pursuing an **M.S. in Digital Marketing** at *Cal Poly Pomona* and expect to graduate in 2027. I also hold a **B.A. in International Relations** from *Saigon University* in Vietnam.
+
+My experience includes:
+
+- Digital marketing
+
+- E-commerce
+
+- Social media marketing
+
+- Marketing research
+
+- Data analysis
+
+I have worked with tools such as *GA4, Looker Studio, R, Quarto, SQL, Qualtrics, Shopify,* and *SEMrush.*
+
+## Let's Connect!
+
+You can [email me](mailto:lsen@cpp.edu) or connect on [LinkedIn](https://www.linkedin.com/in/luong-le-phuong-sen-6883a5276/).

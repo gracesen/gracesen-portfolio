@@ -1,0 +1,23 @@
+---
+title: "Marketing Analytics"
+listing:
+  contents: projects/marketing-analytics
+  type: grid
+  grid-columns: 2
+  categories: true
+  sort: "title"
+  image-height: 200px
+  page-size: 12
+---
+
+This page features selected academic projects completed during my M.S. in Digital Marketing program. Through these projects, I have developed practical experience using R, RStudio, Quarto, Shiny, and machine learning tools to analyze marketing and sales data.
+
+My work includes forecasting revenue, building interactive dashboards, evaluating customer conversion, and translating analytical results into practical business recommendations.
+
+## What You’ll Find
+
+- **Forecasting:** Predicting future revenue using historical sales data.
+- **Customer analytics:** Examining customer characteristics and conversion behavior.
+- **Dashboard development:** Presenting marketing metrics through static and interactive dashboards.
+- **Predictive modeling:** Comparing statistical and machine learning models.
+- **Business insights:** Connecting analytical findings to marketing decisions.
