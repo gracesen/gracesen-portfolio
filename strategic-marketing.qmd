@@ -16,11 +16,11 @@ This page features selected academic, client-based, and professional experiences
 ::: {.column width="55%"}
 ### Promotion and Marketing Performance
 
-As part of my Culminating Experience Project, I am working with Avenue Shabu to evaluate its marketing activities and identify opportunities to improve sales and profitability.
+As part of my Culminating Experience Project, I am analyzing which promotion types are associated with higher customer traffic and positive contribution margin for Avenue Shabu - An AYCE Hot Pot Restaurant in Huntington Beach.
 
-My assigned area compares promotional and non-promotional periods using sales, marketing expenses, food costs, labor costs, and campaign information. The planned analysis includes promotional lift, contribution margin, and return on marketing investment.
+The analysis combines daily Toast sales and transaction data with labor costs, food costs, promotion indicators, and available marketing information. The results will support a practical **Keep, Fix, or Stop** framework for future promotion decisions. This project connects marketing activity with customer traffic, profitability, and more informed budget decisions.
 
-**Skills:** Client consulting, promotion analysis, KPI development, ROMI, and marketing performance measurement.
+**Skills:** Marketing analytics, promotion analysis, contribution margin, KPI development, SQL, data visualization, and client consulting.
 :::
 :::::
 
