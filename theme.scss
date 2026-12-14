@@ -1,5 +1,5 @@
 /*-------------------------------------------------
-  Dusty Rose & Cocoa - Quarto Portfolio Theme
+  Sage Green & Cream - Quarto Portfolio Theme
   Fonts: Poppins + Lora
 --------------------------------------------------*/
 
@@ -8,13 +8,13 @@
 @import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap");
 
 // Brand palette
-$color-primary: #805B65;    // Dusty rose
-$color-secondary: #F0DEE1;  // Soft blush
-$accent-1: #C58B62;         // Warm cocoa
-$accent-2: #B9C9B1;         // Muted sage
+$color-primary: #526B5D;    // Sage green
+$color-secondary: #A8B9A5;  // Soft sage
+$accent-1: #C58B65;         // Warm terracotta
+$accent-2: #D8B49A;         // Light peach
 $neutral-0: #FFFFFF;        // White
-$neutral-1: #FAF7F5;        // Warm cream
-$neutral-9: #30292B;        // Dark cocoa
+$neutral-1: #FAF8F2;        // Cream
+$neutral-9: #29332D;        // Dark green
 
 // Typography
 $font-primary: "Poppins", sans-serif;
@@ -34,13 +34,11 @@ $headings-font-family: $font-secondary;
 // Navbar
 $navbar-bg: $color-primary;
 $navbar-fg: $neutral-0;
-$navbar-hl: $color-secondary;
+$navbar-hl: $accent-2;
 
 /*-- scss:rules --*/
 
-/*-------------------------------------------------
-  Global styles
---------------------------------------------------*/
+/* Global styles */
 
 body {
   font-family: $font-primary;
@@ -56,9 +54,7 @@ p {
   line-height: 1.7;
 }
 
-/*-------------------------------------------------
-  Navbar
---------------------------------------------------*/
+/* Navbar */
 
 .navbar {
   background-color: $color-primary !important;
@@ -71,12 +67,10 @@ p {
 
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
-  color: $color-secondary !important;
+  color: $accent-2 !important;
 }
 
-/*-------------------------------------------------
-  Headings and text
---------------------------------------------------*/
+/* Headings and text */
 
 h1,
 h2,
@@ -88,12 +82,12 @@ h6 {
   font-weight: 600;
 }
 
-h1 {
+h1,
+h2 {
   color: $color-primary;
 }
 
 h2 {
-  color: $color-primary;
   border-bottom: 3px solid $accent-2;
   padding-bottom: 0.35rem;
 }
@@ -108,9 +102,7 @@ h3 {
   font-weight: 700;
 }
 
-/*-------------------------------------------------
-  Links
---------------------------------------------------*/
+/* Links */
 
 a {
   color: $color-primary;
@@ -122,9 +114,7 @@ a {
   }
 }
 
-/*-------------------------------------------------
-  Home page profile
---------------------------------------------------*/
+/* Homepage profile */
 
 img.profile-photo,
 .profile-photo img {
@@ -136,7 +126,7 @@ img.profile-photo,
   object-position: center;
   border-radius: 50% !important;
   border: 7px solid $color-secondary;
-  box-shadow: 0 12px 28px rgba(48, 41, 43, 0.22);
+  box-shadow: 0 12px 28px rgba(41, 51, 45, 0.22);
   display: block;
   margin: 1rem auto;
 }
@@ -153,20 +143,17 @@ img.profile-photo,
   margin: 0;
 }
 
-/*-------------------------------------------------
-  Digital Marketing project sections
---------------------------------------------------*/
+/* Digital Marketing project sections */
+
 .project-section {
   display: grid !important;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 4rem !important;
   align-items: start;
-
   margin-top: 2rem;
   margin-bottom: 5rem;
 }
 
-/* Override Quarto column settings */
 .project-section > .column {
   width: auto !important;
   max-width: none !important;
@@ -176,19 +163,17 @@ img.profile-photo,
   min-width: 0;
 }
 
-/* Project images */
 img.project-image {
   width: 100% !important;
   max-width: 360px !important;
   height: auto;
   display: block;
   margin: 0 auto;
-  border: 4px solid $accent-2;
+  border: 4px solid $color-secondary;
   border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(48, 41, 43, 0.16);
+  box-shadow: 0 8px 20px rgba(41, 51, 45, 0.16);
 }
 
-/* Smaller portrait image for OnPoint section */
 img.livestream-image {
   width: 100% !important;
   max-width: 240px !important;
@@ -201,14 +186,12 @@ img.livestream-image {
   margin-bottom: 1rem;
 }
 
-/*-------------------------------------------------
-  Marketing Analytics listing cards
---------------------------------------------------*/
+/* Marketing Analytics listing cards */
 
 .quarto-grid-item {
   background-color: $neutral-0;
-  border: 1px solid rgba($accent-2, 0.75) !important;
-  border-top: 6px solid $accent-2 !important;
+  border: 1px solid rgba($color-secondary, 0.75) !important;
+  border-top: 6px solid $color-secondary !important;
   border-radius: 10px;
   overflow: hidden;
   transition:
@@ -222,45 +205,50 @@ img.livestream-image {
 
 .quarto-grid-item:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(48, 41, 43, 0.14);
+  box-shadow: 0 10px 24px rgba(41, 51, 45, 0.14);
 }
 
 /* Category tags */
+
 .listing-category,
 .quarto-category {
-  background-color: rgba($accent-2, 0.35) !important;
+  background-color: rgba($color-secondary, 0.35) !important;
   color: $neutral-9 !important;
-  border: 1px solid $accent-2 !important;
+  border: 1px solid $color-secondary !important;
 }
 
-/*-------------------------------------------------
-  Buttons
---------------------------------------------------*/
+/* Buttons */
 
 .btn-primary {
-  background-color: $accent-1 !important;
-  border-color: $accent-1 !important;
+  background-color: $color-primary !important;
+  border-color: $color-primary !important;
   color: $neutral-0 !important;
 }
 
 .btn-primary:hover {
-  background-color: darken($accent-1, 10%) !important;
-  border-color: darken($accent-1, 10%) !important;
+  background-color: darken($color-primary, 10%) !important;
+  border-color: darken($color-primary, 10%) !important;
   color: $neutral-0 !important;
 }
 
-/*-------------------------------------------------
-  Table of contents
---------------------------------------------------*/
+.btn-outline-secondary {
+  color: $color-primary !important;
+  border-color: $color-primary !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: $color-primary !important;
+  color: $neutral-0 !important;
+}
+
+/* Table of contents */
 
 #TOC .active {
   color: $color-primary !important;
   border-left-color: $accent-2 !important;
 }
 
-/*-------------------------------------------------
-  Code blocks
---------------------------------------------------*/
+/* Code blocks */
 
 pre code {
   background-color: $neutral-9;
@@ -268,13 +256,11 @@ pre code {
   font-size: 1rem;
   padding: 0.9rem 1.1rem;
   border-radius: 6px;
-  border: 2px solid $accent-2;
+  border: 2px solid $color-secondary;
   overflow-x: auto;
 }
 
-/*-------------------------------------------------
-  Highlight utility
---------------------------------------------------*/
+/* Highlight utility */
 
 .highlight {
   background-color: $accent-1;
@@ -284,25 +270,13 @@ pre code {
 }
 
 /* Text selection */
+
 ::selection {
   background-color: $color-secondary;
   color: $neutral-9;
 }
 
-/*-------------------------------------------------
-  Mobile layout
---------------------------------------------------*/
-@media (max-width: 768px) {
-  .project-section {
-    grid-template-columns: 1fr;
-    gap: 2rem !important;
-    margin-bottom: 3.5rem;
-  }
-
-  img.project-image {
-    max-width: 100% !important;
-  }
-}
+/* Homepage buttons */
 
 .hero-buttons {
   margin-top: 1.5rem;
@@ -316,6 +290,26 @@ pre code {
   padding: 0.65rem 1.2rem;
 }
 
+/* Hide Netlify badge */
+
 #nl-badge-frame {
   display: none !important;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  .project-section {
+    grid-template-columns: 1fr;
+    gap: 2rem !important;
+    margin-bottom: 3.5rem;
+  }
+
+  img.project-image {
+    max-width: 100% !important;
+  }
+
+  .profile-intro {
+    padding-left: 0;
+  }
 }
