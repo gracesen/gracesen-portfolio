@@ -28,4 +28,7 @@ format:
   html:
     theme: [flatly, theme.scss]
     toc: true
-    include-in-header: includes/ga4.html
+    include-in-header:
+      - includes/ga4.html
+      - includes/gsc-verification.html
+      
