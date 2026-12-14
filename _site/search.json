@@ -228,7 +228,7 @@
     "href": "presentation.html#website-structure",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Website Structure",
-    "text": "Website Structure\nThe portfolio includes:\n\nHome page\nDigital Marketing projects\nMarketing Analytics projects\nRésumé\nWebsite Traffic Analytics\nRevealJS presentation\n\nThe navigation is designed so visitors can quickly find my background, skills, work samples, and contact information."
+    "text": "Website Structure\nThe portfolio includes:\n\nHome page\nDigital Marketing projects\nMarketing Analytics projects\nRésumé\nWebsite Traffic Analytics\nRevealJS presentation\n\nThe navigation allows visitors to quickly find my background, skills, work samples, and contact information."
   },
   {
     "objectID": "presentation.html#design-philosophy",
@@ -249,7 +249,7 @@
     "href": "presentation.html#digital-marketing-project-example",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Digital Marketing Project Example",
-    "text": "Digital Marketing Project Example\n\n\n\n\nAvenue Shabu\nFor this client project, I examined marketing performance and promotional activity.\nMy work focused on:\n\nPromotion analysis\nSales and cost comparison\nKPI development\nContribution margin\nMarketing performance recommendations\n\nThis project helped me connect marketing activities to business outcomes."
+    "text": "Digital Marketing Project Example\nAvenue Shabu\nFor this client project, I examined marketing performance and promotional activity.\nMy work focused on:\n\nPromotion analysis\nSales and cost comparison\nKPI development\nContribution margin\nMarketing performance recommendations\n\nThis project helped me connect marketing activities to business outcomes."
   },
   {
     "objectID": "presentation.html#marketing-analytics-experience",
@@ -263,7 +263,7 @@
     "href": "presentation.html#analytics-project-examples",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Analytics Project Examples",
-    "text": "Analytics Project Examples\n\n\nRevenue Forecasting\n\nUsed historical sales data to examine revenue patterns and support planning decisions.\n\nCustomer Conversion\n\nAnalyzed customer characteristics and conversion behavior to identify useful marketing insights."
+    "text": "Analytics Project Examples\nRevenue Forecasting\nUsed historical sales data to examine revenue patterns and support planning decisions.\nCustomer Conversion\nAnalyzed customer characteristics and conversion behavior to identify useful marketing insights.\nWebsite Traffic Analytics\nUsed GA4 data to evaluate how visitors interacted with my professional portfolio website."
   },
   {
     "objectID": "presentation.html#website-traffic-analytics",
@@ -277,7 +277,7 @@
     "href": "presentation.html#website-traffic-findings",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Website Traffic Findings",
-    "text": "Website Traffic Findings\nReplace this text with your actual GA4 results:\n\nThe website received [number] users during the analysis period.\nThe most visited page was [page name].\nThe main traffic source was [source or medium].\nMost visitors used [desktop/mobile] devices.\nThe page with the strongest engagement was [page name].\n\nThese findings can help guide future content and website improvements."
+    "text": "Website Traffic Findings\nThe homepage was the most visited page, with 27 views out of 56 total page views.\nMobile visitors represented 8 of 11 active users, or approximately 72.7% of active users.\nThe traffic acquisition export showed 16 Direct sessions, including 7 engaged sessions.\nThese results suggest that the homepage and mobile experience are especially important for the portfolio."
   },
   {
     "objectID": "presentation.html#website-recommendations",
@@ -291,14 +291,14 @@
     "href": "presentation.html#technical-implementation",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Technical Implementation",
-    "text": "Technical Implementation\nThe portfolio was created using:\n\nQuarto\nMarkdown and QMD files\nHTML\nSCSS\nGitHub\nNetlify\nGA4\n\nThe project is reproducible because the website content, styling, and report files are stored in the GitHub repository."
+    "text": "Technical Implementation\nThe portfolio was created using:\n\nQuarto\nMarkdown and QMD files\nHTML\nSCSS\nGitHub\nNetlify\nGA4\nLooker Studio\n\nThe project is reproducible because the website content, styling, and report files are stored in the GitHub repository."
   },
   {
     "objectID": "presentation.html#what-this-portfolio-demonstrates",
     "href": "presentation.html#what-this-portfolio-demonstrates",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "What This Portfolio Demonstrates",
-    "text": "What This Portfolio Demonstrates\nThis portfolio shows my ability to:\n\nPlan and organize a professional website\nCommunicate marketing experience clearly\nAnalyze marketing and customer data\nCreate visual reports and presentations\nUse digital marketing and analytics tools\nTranslate analysis into business recommendations"
+    "text": "What This Portfolio Demonstrates\nThis portfolio shows my ability to:\n\nPlan and organize a professional website\nCommunicate marketing experience clearly\nAnalyze marketing and customer data\nCreate visual reports and presentations\nUse digital marketing and analytics tools\nTranslate analysis into practical recommendations"
   },
   {
     "objectID": "presentation.html#thank-you",
@@ -439,5 +439,47 @@
     "title": "Contact Us",
     "section": "",
     "text": "Template"
+  },
+  {
+    "objectID": "presentation.html#grace-sen-digital-marketing-portfolio",
+    "href": "presentation.html#grace-sen-digital-marketing-portfolio",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "Grace Sen | Digital Marketing Portfolio",
+    "text": "Grace Sen | Digital Marketing Portfolio\nDigital Marketing and Marketing Analytics\nGrace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
+  },
+  {
+    "objectID": "presentation.html#website-traffic-analytics-1",
+    "href": "presentation.html#website-traffic-analytics-1",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "Website Traffic Analytics",
+    "text": "Website Traffic Analytics\nThe GA4 analysis covered:\nNovember 13–December 12, 2026\nThe analysis examined:\n\nActive users\nSessions\nEngaged sessions\nEngagement rate\nPage views\nTraffic sources\nTop pages\nDevice categories\n\nThe data was exported from GA4 and summarized in a Quarto report and Looker Studio dashboard."
+  },
+  {
+    "objectID": "presentation.html#ga4-results-snapshot",
+    "href": "presentation.html#ga4-results-snapshot",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "GA4 Results Snapshot",
+    "text": "GA4 Results Snapshot\n\n\n\nMetric\nResult\n\n\n\n\nActive users\n11\n\n\nSessions\n16\n\n\nEngaged sessions\n7\n\n\nEngagement rate\n43.75%\n\n\nPage views\n56\n\n\nMobile users\n8\n\n\nDesktop users\n3"
+  },
+  {
+    "objectID": "presentation.html#ga4-metrics-visualized",
+    "href": "presentation.html#ga4-metrics-visualized",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "GA4 Metrics Visualized",
+    "text": "GA4 Metrics Visualized\n\n\nPage views\n\n\n\n56\n\n\n\nSessions\n\n\n\n16\n\n\n\nActive users\n\n\n\n11\n\n\n\nEngaged sessions\n\n\n\n7"
+  },
+  {
+    "objectID": "presentation.html#website-improvements",
+    "href": "presentation.html#website-improvements",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "Website Improvements",
+    "text": "Website Improvements\nBased on the initial traffic results, I would:\n\nMake the résumé and project links easier to find.\nImprove the mobile layout and navigation.\nAdd stronger links between project pages.\nUse UTM links when sharing the website.\nCheck inconsistent .html and non-.html page URLs.\nContinue collecting data before making long-term conclusions."
+  },
+  {
+    "objectID": "presentation.html#data-limitations",
+    "href": "presentation.html#data-limitations",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "Data Limitations",
+    "text": "Data Limitations\nThis is an early analysis because GA4 was recently connected to the website.\nThe traffic-source export included only the Direct channel, so a complete comparison of acquisition channels was not possible.\nThe results may also include my own visits while testing the website. Therefore, these results should be treated as an initial baseline."
   }
 ]

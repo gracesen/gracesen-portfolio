@@ -11,7 +11,7 @@ format:
     footer: "Grace Sen | Digital Marketing Portfolio"
 ---
 
-## My Professional Portfolio
+## Grace Sen \| Digital Marketing Portfolio
 
 ### Digital Marketing and Marketing Analytics
 
@@ -62,7 +62,7 @@ The portfolio includes:
 - Website Traffic Analytics
 - RevealJS presentation
 
-The navigation is designed so visitors can quickly find my background, skills, work samples, and contact information.
+The navigation allows visitors to quickly find my background, skills, work samples, and contact information.
 
 ------------------------------------------------------------------------
 
@@ -97,12 +97,6 @@ These projects include experience with content strategy, social media, e-commerc
 
 ## Digital Marketing Project Example
 
-::::: columns
-::: {.column width="45%"}
-![](images/digital-marketing/avenue-shabu.png){fig-alt="Avenue Shabu marketing project"}
-:::
-
-::: {.column width="55%"}
 ### Avenue Shabu
 
 For this client project, I examined marketing performance and promotional activity.
@@ -116,8 +110,6 @@ My work focused on:
 - Marketing performance recommendations
 
 This project helped me connect marketing activities to business outcomes.
-:::
-:::::
 
 ------------------------------------------------------------------------
 
@@ -140,68 +132,125 @@ Tools used include:
 
 ## Analytics Project Examples
 
-::::: columns
-::: {.column width="50%"}
 ### Revenue Forecasting
 
-![](images/projects/amazon-forecast.png){fig-alt="Amazon weekly revenue forecasting project"}
-
 Used historical sales data to examine revenue patterns and support planning decisions.
-:::
 
-::: {.column width="50%"}
 ### Customer Conversion
 
-![](images/projects/conversion-modeling.png){fig-alt="Customer conversion modeling project"}
-
 Analyzed customer characteristics and conversion behavior to identify useful marketing insights.
-:::
-:::::
+
+### Website Traffic Analytics
+
+Used GA4 data to evaluate how visitors interacted with my professional portfolio website.
 
 ------------------------------------------------------------------------
 
 ## Website Traffic Analytics
 
-The Website Traffic Analytics page evaluates how visitors use my portfolio.
+The GA4 analysis covered:
 
-The analysis focuses on:
+**November 13–December 12, 2026**
 
-- Users and sessions
+The analysis examined:
+
+- Active users
+- Sessions
 - Engaged sessions
 - Engagement rate
+- Page views
 - Traffic sources
 - Top pages
 - Device categories
-- Visitor behavior
 
-The report also explains the data source, date range, metric definitions, and limitations.
+The data was exported from GA4 and summarized in a Quarto report and Looker Studio dashboard.
+
+------------------------------------------------------------------------
+
+## GA4 Results Snapshot
+
+| Metric           | Result |
+|------------------|-------:|
+| Active users     |     11 |
+| Sessions         |     16 |
+| Engaged sessions |      7 |
+| Engagement rate  | 43.75% |
+| Page views       |     56 |
+| Mobile users     |      8 |
+| Desktop users    |      3 |
+
+------------------------------------------------------------------------
+
+## GA4 Metrics Visualized
+
+::::::::::: {style="font-size: 0.75em; text-align: left; max-width: 900px; margin: auto;"}
+<p><strong>Page views</strong></p>
+
+:::: {style="background:#eadde1; height:34px; width:100%; border-radius:6px;"}
+::: {style="background:#8b6571; height:34px; width:100%; border-radius:6px; padding-left:12px; color:white; line-height:34px;"}
+56
+:::
+::::
+
+<p><strong>Sessions</strong></p>
+
+:::: {style="background:#eadde1; height:34px; width:100%; border-radius:6px;"}
+::: {style="background:#9b7882; height:34px; width:29%; border-radius:6px; padding-left:12px; color:white; line-height:34px;"}
+16
+:::
+::::
+
+<p><strong>Active users</strong></p>
+
+:::: {style="background:#eadde1; height:34px; width:100%; border-radius:6px;"}
+::: {style="background:#a98791; height:34px; width:20%; border-radius:6px; padding-left:12px; color:white; line-height:34px;"}
+11
+:::
+::::
+
+<p><strong>Engaged sessions</strong></p>
+
+:::: {style="background:#eadde1; height:34px; width:100%; border-radius:6px;"}
+::: {style="background:#b999a1; height:34px; width:13%; border-radius:6px; padding-left:12px; color:white; line-height:34px;"}
+7
+:::
+::::
+:::::::::::
 
 ------------------------------------------------------------------------
 
 ## Website Traffic Findings
 
-Replace this text with your actual GA4 results:
+The homepage was the most visited page, with **27 views** out of 56 total page views.
 
-- The website received **\[number\] users** during the analysis period.
-- The most visited page was **\[page name\]**.
-- The main traffic source was **\[source or medium\]**.
-- Most visitors used **\[desktop/mobile\]** devices.
-- The page with the strongest engagement was **\[page name\]**.
+Mobile visitors represented **8 of 11 active users**, or approximately **72.7%** of active users.
 
-These findings can help guide future content and website improvements.
+The traffic acquisition export showed **16 Direct sessions**, including **7 engaged sessions**.
+
+These results suggest that the homepage and mobile experience are especially important for the portfolio.
 
 ------------------------------------------------------------------------
 
-## Website Recommendations
+## Website Improvements
 
-Based on the traffic analysis, I recommend:
+Based on the initial traffic results, I would:
 
-- Making the résumé link easy to find
-- Adding stronger contact calls to action
-- Improving internal links between projects
-- Continuing to optimize the mobile layout
-- Using descriptive page titles and image alt text
-- Collecting more data before making long-term conclusions
+- Make the résumé and project links easier to find.
+- Improve the mobile layout and navigation.
+- Add stronger links between project pages.
+- Use UTM links when sharing the website.
+- Check inconsistent `.html` and non-`.html` page URLs.
+- Continue collecting data before making long-term conclusions.
+
+------------------------------------------------------------------------
+
+## Data Limitations
+
+This is an early analysis because GA4 was recently connected to the website.
+
+The traffic-source export included only the Direct channel, so a complete comparison of acquisition channels was not possible.
+
+The results may also include my own visits while testing the website. Therefore, these results should be treated as an initial baseline.
 
 ------------------------------------------------------------------------
 
@@ -216,6 +265,7 @@ The portfolio was created using:
 - GitHub
 - Netlify
 - GA4
+- Looker Studio
 
 The project is reproducible because the website content, styling, and report files are stored in the GitHub repository.
 
@@ -230,7 +280,7 @@ This portfolio shows my ability to:
 - Analyze marketing and customer data
 - Create visual reports and presentations
 - Use digital marketing and analytics tools
-- Translate analysis into business recommendations
+- Translate analysis into practical recommendations
 
 ------------------------------------------------------------------------
 
@@ -244,4 +294,4 @@ I am interested in opportunities related to digital marketing, marketing analyti
 
 [Contact me](mailto:lsen@cpp.edu)
 
-[LinkedIn](https://www.linkedin.com/in/your-profile)
+[LinkedIn](https://www.linkedin.com/in/luong-le-phuong-sen-6883a527/)
