@@ -23,21 +23,21 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Hi 👋 I’m Grace Sen",
+    "title": "Hi! I’m Grace Sen",
     "section": "",
     "text": "I enjoy using data and digital tools to understand customer behavior, evaluate marketing performance, and develop practical recommendations.\nI look beyond the numbers to understand the story behind them and communicate insights in a clear, useful way."
   },
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
-    "title": "Hi 👋 I’m Grace Sen",
+    "title": "Hi! I’m Grace Sen",
     "section": "About Me",
-    "text": "About Me\nI am currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona and expect to graduate in 2027. I also hold a B.A. in International Relations from Saigon University in Vietnam.\nMy experience includes:\n\nDigital marketing\nE-commerce\nSocial media marketing\nMarketing research\nData analysis\n\nI have worked with tools such as GA4, Looker Studio, R, Quarto, SQL, Qualtrics, Shopify, and SEMrush."
+    "text": "About Me\nI am currently pursuing an M.S. in Digital Marketing at Cal Poly Pomona and expect to graduate in 2027. I also hold a B.A. in International Relations from Saigon University in Vietnam.\nMy experience includes:\n\nDigital marketing\nE-commerce\nSocial media marketing\nMarketing research\nData analysis\n\nI have worked with tools such as GA4, Looker Studio, R, Quarto, SQL, Qualtrics, Shopify, and SEMrush.\n\nView My Projects\nDownload My Résumé"
   },
   {
     "objectID": "index.html#lets-connect",
     "href": "index.html#lets-connect",
-    "title": "Hi 👋 I’m Grace Sen",
+    "title": "Hi! I’m Grace Sen",
     "section": "Let’s Connect!",
     "text": "Let’s Connect!\nYou can email me or connect on LinkedIn."
   },
@@ -203,11 +203,11 @@
     "text": "This project examines how Avenue Shabu can use customer and marketing data to support sales growth and improve marketing decisions."
   },
   {
-    "objectID": "presentation.html#my-professional-portfolio",
-    "href": "presentation.html#my-professional-portfolio",
+    "objectID": "presentation.html#grace-sen-digital-marketing-portfolio",
+    "href": "presentation.html#grace-sen-digital-marketing-portfolio",
     "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "My Professional Portfolio",
-    "text": "My Professional Portfolio\nDigital Marketing and Marketing Analytics\nGrace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
+    "section": "Grace Sen | Digital Marketing Portfolio",
+    "text": "Grace Sen | Digital Marketing Portfolio\nDigital Marketing and Marketing Analytics\nGrace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
   },
   {
     "objectID": "presentation.html#project-purpose",
@@ -266,11 +266,25 @@
     "text": "Analytics Project Examples\nRevenue Forecasting\nUsed historical sales data to examine revenue patterns and support planning decisions.\nCustomer Conversion\nAnalyzed customer characteristics and conversion behavior to identify useful marketing insights.\nWebsite Traffic Analytics\nUsed GA4 data to evaluate how visitors interacted with my professional portfolio website."
   },
   {
-    "objectID": "presentation.html#website-traffic-analytics",
-    "href": "presentation.html#website-traffic-analytics",
+    "objectID": "presentation.html#website-traffic-analytics-1",
+    "href": "presentation.html#website-traffic-analytics-1",
     "title": "Grace Sen | Digital Marketing Portfolio",
     "section": "Website Traffic Analytics",
-    "text": "Website Traffic Analytics\nThe Website Traffic Analytics page evaluates how visitors use my portfolio.\nThe analysis focuses on:\n\nUsers and sessions\nEngaged sessions\nEngagement rate\nTraffic sources\nTop pages\nDevice categories\nVisitor behavior\n\nThe report also explains the data source, date range, metric definitions, and limitations."
+    "text": "Website Traffic Analytics\nThe GA4 analysis covered:\nNovember 13–December 12, 2026\nThe analysis examined:\n\nActive users\nSessions\nEngaged sessions\nEngagement rate\nPage views\nTraffic sources\nTop pages\nDevice categories\n\nThe data was exported from GA4 and summarized in a Quarto report and Looker Studio dashboard."
+  },
+  {
+    "objectID": "presentation.html#ga4-results-snapshot",
+    "href": "presentation.html#ga4-results-snapshot",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "GA4 Results Snapshot",
+    "text": "GA4 Results Snapshot\n\n\n\nMetric\nResult\n\n\n\n\nActive users\n11\n\n\nSessions\n16\n\n\nEngaged sessions\n7\n\n\nEngagement rate\n43.75%\n\n\nPage views\n56\n\n\nMobile users\n8\n\n\nDesktop users\n3"
+  },
+  {
+    "objectID": "presentation.html#ga4-metrics-visualized",
+    "href": "presentation.html#ga4-metrics-visualized",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "GA4 Metrics Visualized",
+    "text": "GA4 Metrics Visualized\n\n\nPage views\n\n\n\n56\n\n\n\nSessions\n\n\n\n16\n\n\n\nActive users\n\n\n\n11\n\n\n\nEngaged sessions\n\n\n\n7"
   },
   {
     "objectID": "presentation.html#website-traffic-findings",
@@ -280,11 +294,18 @@
     "text": "Website Traffic Findings\nThe homepage was the most visited page, with 27 views out of 56 total page views.\nMobile visitors represented 8 of 11 active users, or approximately 72.7% of active users.\nThe traffic acquisition export showed 16 Direct sessions, including 7 engaged sessions.\nThese results suggest that the homepage and mobile experience are especially important for the portfolio."
   },
   {
-    "objectID": "presentation.html#website-recommendations",
-    "href": "presentation.html#website-recommendations",
+    "objectID": "presentation.html#website-improvements",
+    "href": "presentation.html#website-improvements",
     "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "Website Recommendations",
-    "text": "Website Recommendations\nBased on the traffic analysis, I recommend:\n\nMaking the résumé link easy to find\nAdding stronger contact calls to action\nImproving internal links between projects\nContinuing to optimize the mobile layout\nUsing descriptive page titles and image alt text\nCollecting more data before making long-term conclusions"
+    "section": "Website Improvements",
+    "text": "Website Improvements\nBased on the initial traffic results, I would:\n\nMake the résumé and project links easier to find.\nImprove the mobile layout and navigation.\nAdd stronger links between project pages.\nUse UTM links when sharing the website.\nCheck inconsistent .html and non-.html page URLs.\nContinue collecting data before making long-term conclusions."
+  },
+  {
+    "objectID": "presentation.html#data-limitations",
+    "href": "presentation.html#data-limitations",
+    "title": "Grace Sen | Digital Marketing Portfolio",
+    "section": "Data Limitations",
+    "text": "Data Limitations\nThis is an early analysis because GA4 was recently connected to the website.\nThe traffic-source export included only the Direct channel, so a complete comparison of acquisition channels was not possible.\nThe results may also include my own visits while testing the website. Therefore, these results should be treated as an initial baseline."
   },
   {
     "objectID": "presentation.html#technical-implementation",
@@ -439,47 +460,5 @@
     "title": "Contact Us",
     "section": "",
     "text": "Template"
-  },
-  {
-    "objectID": "presentation.html#grace-sen-digital-marketing-portfolio",
-    "href": "presentation.html#grace-sen-digital-marketing-portfolio",
-    "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "Grace Sen | Digital Marketing Portfolio",
-    "text": "Grace Sen | Digital Marketing Portfolio\nDigital Marketing and Marketing Analytics\nGrace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
-  },
-  {
-    "objectID": "presentation.html#website-traffic-analytics-1",
-    "href": "presentation.html#website-traffic-analytics-1",
-    "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "Website Traffic Analytics",
-    "text": "Website Traffic Analytics\nThe GA4 analysis covered:\nNovember 13–December 12, 2026\nThe analysis examined:\n\nActive users\nSessions\nEngaged sessions\nEngagement rate\nPage views\nTraffic sources\nTop pages\nDevice categories\n\nThe data was exported from GA4 and summarized in a Quarto report and Looker Studio dashboard."
-  },
-  {
-    "objectID": "presentation.html#ga4-results-snapshot",
-    "href": "presentation.html#ga4-results-snapshot",
-    "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "GA4 Results Snapshot",
-    "text": "GA4 Results Snapshot\n\n\n\nMetric\nResult\n\n\n\n\nActive users\n11\n\n\nSessions\n16\n\n\nEngaged sessions\n7\n\n\nEngagement rate\n43.75%\n\n\nPage views\n56\n\n\nMobile users\n8\n\n\nDesktop users\n3"
-  },
-  {
-    "objectID": "presentation.html#ga4-metrics-visualized",
-    "href": "presentation.html#ga4-metrics-visualized",
-    "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "GA4 Metrics Visualized",
-    "text": "GA4 Metrics Visualized\n\n\nPage views\n\n\n\n56\n\n\n\nSessions\n\n\n\n16\n\n\n\nActive users\n\n\n\n11\n\n\n\nEngaged sessions\n\n\n\n7"
-  },
-  {
-    "objectID": "presentation.html#website-improvements",
-    "href": "presentation.html#website-improvements",
-    "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "Website Improvements",
-    "text": "Website Improvements\nBased on the initial traffic results, I would:\n\nMake the résumé and project links easier to find.\nImprove the mobile layout and navigation.\nAdd stronger links between project pages.\nUse UTM links when sharing the website.\nCheck inconsistent .html and non-.html page URLs.\nContinue collecting data before making long-term conclusions."
-  },
-  {
-    "objectID": "presentation.html#data-limitations",
-    "href": "presentation.html#data-limitations",
-    "title": "Grace Sen | Digital Marketing Portfolio",
-    "section": "Data Limitations",
-    "text": "Data Limitations\nThis is an early analysis because GA4 was recently connected to the website.\nThe traffic-source export included only the Direct channel, so a complete comparison of acquisition channels was not possible.\nThe results may also include my own visits while testing the website. Therefore, these results should be treated as an initial baseline."
   }
 ]

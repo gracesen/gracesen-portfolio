@@ -1,5 +1,8 @@
 ---
-title: "Hi 👋 I'm Grace Sen"
+title: "Hi! I'm Grace Sen"
+format:
+  html:
+    toc: false
 ---
 
 ::::: columns
@@ -31,6 +34,12 @@ My experience includes:
 - Data analysis
 
 I have worked with tools such as *GA4, Looker Studio, R, Quarto, SQL, Qualtrics, Shopify,* and *SEMrush.*
+
+::: hero-buttons
+[View My Projects](strategic-marketing.qmd){.btn .btn-primary}
+
+[Download My Résumé](resume.qmd){.btn .btn-outline-secondary}
+:::
 
 ## Let's Connect!
 
