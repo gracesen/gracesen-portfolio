@@ -4,34 +4,53 @@ author: "Grace Sen"
 format:
   html:
     toc: false
+description: "Definitions and limitations for the GA4 metrics used in Grace Sen's portfolio traffic report."
 ---
 
-# Purpose
+## Purpose
 
-This codebook defines the fields and metrics used in the Website Traffic Analytics report.
+This codebook explains the fields and metrics used in the **Website Traffic Analytics** report. It helps readers understand how the GA4 results were measured and how they should be interpreted.
 
-# Data Source
+## Data Source and Scope
 
-The data comes from Google Analytics 4 for:
+The data comes from Google Analytics 4 (GA4), collected from the following portfolio website:
 
 [Grace Sen Portfolio](https://gracesenportfolio.netlify.app/)
 
-# Field Definitions
+The report uses GA4 exports for traffic acquisition, pages and screens, and technology/device information. The analysis period and access date are reported in the main traffic analytics report because these values may change as the website collects additional data.
 
-| Field | Definition | Source | Caveat |
-|------------------|------------------|------------------|------------------|
-| Date | Date associated with the traffic record | GA4 | Uses the GA4 property time zone |
-| Users | Number of users who visited the website | GA4 | May be affected by consent settings |
-| Sessions | Number of visits to the website | GA4 | One user may have multiple sessions |
-| Engaged sessions | Sessions with meaningful engagement | GA4 | Based on GA4 engagement rules |
+## Field Definitions
+
+| Field | Definition | Source | Interpretation or Caveat |
+|:-----------------|:-----------------|:-----------------|:-----------------|
+| Date | Calendar date associated with the traffic record | GA4 | Uses the time zone configured for the GA4 property |
+| Active users | Number of distinct users who engaged with the website during the selected period | GA4 | A user may be counted once even if they visit multiple times |
+| Sessions | Number of visits that began during the selected period | GA4 | One user may generate multiple sessions |
+| Engaged sessions | Sessions that met GA4's engagement criteria | GA4 | Based on GA4 engagement rules |
 | Engagement rate | Engaged sessions divided by total sessions | GA4 | This is not a conversion rate |
-| Page path | Page URL visited by the user | GA4 | Query parameters may create separate paths |
-| Page views | Number of page-view events | GA4 | Repeated views are counted |
-| Session source | Source that brought the visitor | GA4 | Missing tracking information may appear as direct |
-| Session medium | Medium associated with the session | GA4 | UTM tagging affects this field |
-| Device category | Desktop, mobile, or tablet | GA4 | Based on detected device information |
-| Event count | Total number of tracked events | GA4 | Depends on the tracking setup |
+| Page path | URL path visited on the website | GA4 | Different URL formats, query parameters, or trailing slashes may appear as separate paths |
+| Page title | Title displayed for a page in GA4 | GA4 | Small title changes can create separate page-title records |
+| Views | Number of times a page or screen was viewed | GA4 | Repeated views are included |
+| Average engagement time | Average time that the website was actively in focus for users | GA4 | This is not the same as total time spent on the website |
+| Session source | Source that brought a visitor to the website | GA4 | Missing campaign information may be classified as Direct |
+| Session medium | Medium associated with the session source | GA4 | UTM tags and referral information affect this field |
+| Default channel group | GA4 grouping of traffic, such as Direct, Organic Search, Referral, or Social | GA4 | Classification depends on source and medium information |
+| Device category | Device type detected for the visit: desktop, mobile, or tablet | GA4 | Based on the device information available to GA4 |
+| Event count | Total number of tracked events | GA4 | Depends on the events configured in the website's tracking setup |
 
-# Metric Notes
+## Metric Notes
 
-The results should be interpreted as an initial website baseline. Because the website is new, the number of visitors may be limited. Self-visits, privacy settings, and consent choices may also affect the reported values.
+- **Active users:** GA4 may use modeled or consent-adjusted data, so these values may not represent every individual visitor.
+- **Sessions:** A session represents a visit, not a unique person. The same user can create multiple sessions.
+- **Engagement rate:** A high engagement rate does not necessarily mean that visitors completed a desired action, such as downloading a résumé or sending an email.
+- **Page views:** Repeated views count toward the total, so page views may be higher than the number of unique visitors.
+- **Traffic sources:** Untagged links, privacy settings, and direct visits may make traffic-source comparisons incomplete.
+- **UTM parameters:** UTM tags should be used when sharing the portfolio through LinkedIn, email, campaigns, or job applications.
+
+## Limitations
+
+This codebook supports an initial website traffic baseline. The website is still collecting data, and the results may change as the number of visitors increases.
+
+Self-visits, testing activity, browser privacy settings, consent choices, and inconsistent URL formats may also affect the reported values.
+
+For the most current values, refer to the embedded Looker Studio dashboard and confirm that its date range matches the reporting period stated in the Website Traffic Analytics report.
