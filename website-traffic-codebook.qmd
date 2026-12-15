@@ -3,7 +3,7 @@ title: "Website Traffic Analytics Codebook"
 author: "Grace Sen"
 format:
   html:
-    toc: true
+    toc: false
 ---
 
 # Purpose
