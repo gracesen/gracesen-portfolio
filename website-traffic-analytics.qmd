@@ -6,6 +6,16 @@ format:
     toc: false
 ---
 
+# Looker Studio Dashboard
+
+The interactive dashboard below summarizes the website's current live GA4 traffic, page performance, traffic sources, and device usage.
+
+<iframe width="600" height="443" src="https://datastudio.google.com:/embed/reporting/71cfbe4b-6fef-4dee-aea7-070e77b372b8/page/WvUFG" frameborder="0" style="border:0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox">
+
+</iframe>
+
+[Open the dashboard in a new tab](https://datastudio.google.com/reporting/71cfbe4b-6fef-4dee-aea7-070e77b372b8)
+
 # Overview
 
 This report analyzes traffic to my professional portfolio website using Google Analytics 4 (GA4). The purpose is to understand how visitors find the website, which pages they view, and how they engage with the content.
@@ -28,16 +38,6 @@ The analysis is based on exported GA4 reports for traffic acquisition, pages and
 | Engaged sessions |      7 |
 | Engagement rate  | 43.75% |
 | Page views       |     56 |
-
-# Looker Studio Dashboard
-
-The interactive dashboard below summarizes the website's GA4 traffic, page performance, traffic sources, and device usage.
-
-<iframe width="600" height="443" src="https://datastudio.google.com:/embed/reporting/71cfbe4b-6fef-4dee-aea7-070e77b372b8/page/WvUFG" frameborder="0" style="border:0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox">
-
-</iframe>
-
-[Open the dashboard in a new tab](https://datastudio.google.com/reporting/71cfbe4b-6fef-4dee-aea7-070e77b372b8)
 
 # Traffic Sources
 
