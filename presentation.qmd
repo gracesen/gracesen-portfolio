@@ -1,6 +1,5 @@
 ---
-title: "Grace Sen | Digital Marketing Portfolio"
-author: "Grace Sen"
+title: "Grace Sen | Portfolio Website"
 format:
   revealjs:
     theme: [default, presentation.scss]
@@ -8,14 +7,14 @@ format:
     transition: fade
     width: 1600
     height: 900
-    footer: "Grace Sen | Digital Marketing Portfolio"
+    footer: "Cal Poly Pomona - MSDM - IBM 6500 - Fall 2026"
 ---
 
-## Grace Sen \| Digital Marketing Portfolio
+## My Professional Portfolio
 
-### Digital Marketing and Marketing Analytics
+### Digital Marketing & Marketing Analytics
 
-Grace Sen
+[Grace Sen]{style="color:#C58B65;"}
 
 M.S. Digital Marketing\
 Cal Poly Pomona
@@ -24,66 +23,52 @@ Cal Poly Pomona
 
 ------------------------------------------------------------------------
 
-## Project Purpose
+## Portfolio Purpose
 
-This portfolio was created to present my background and project experience to:
+This website is designed for:
 
 - Employers and recruiters
 - Digital marketing teams
 - Marketing analytics teams
 - Small-business clients
 
-The website brings together my marketing, analytics, research, and e-commerce experience in one place.
+### Main goal
 
-------------------------------------------------------------------------
-
-## My Career Focus
-
-I am interested in roles related to:
-
-- Digital marketing
-- Marketing analytics
-- Customer insights
-- Marketing performance measurement
-- E-commerce and campaign analysis
-
-My goal is to connect customer behavior and marketing data to practical business recommendations.
+To present my experience, projects, technical skills, and career direction in one professional portfolio.
 
 ------------------------------------------------------------------------
 
 ## Website Structure
 
-The portfolio includes:
+The website includes:
 
-- Home page
-- Digital Marketing projects
-- Marketing Analytics projects
-- Résumé
-- Website Traffic Analytics
-- RevealJS presentation
-
-The navigation allows visitors to quickly find my background, skills, work samples, and contact information.
+- **Home** — personal introduction and career focus
+- **Digital Marketing** — marketing strategy and client projects
+- **Marketing Analytics** — analytics projects and case studies
+- **Résumé** — education, experience, and skills
+- **Website Traffic** — GA4 and Looker Studio analysis
+- **Presentation** — this RevealJS portfolio presentation
 
 ------------------------------------------------------------------------
 
 ## Design Philosophy
 
-The website uses a simple and professional visual style.
+### Simple, professional, and easy to navigate
 
-- Dusty rose and cocoa color palette
-- Consistent typography
-- Clear headings and navigation
+- Sage-green and cream color palette
+- Consistent typography and spacing
+- Clear navigation
 - Short project summaries
-- Visual examples for selected projects
-- Responsive layout for different screen sizes
+- Responsive layout
+- Data presented in a practical way
 
-The goal is to make the website professional while still showing my personal style.
+[The design will continue to evolve with my career goals and work experience.]{style="color:#C58B65;"}
 
 ------------------------------------------------------------------------
 
-## Digital Marketing Experience
+## Digital Marketing Projects
 
-My digital marketing work includes:
+My digital marketing experience includes:
 
 - Avenue Shabu client project
 - CPP Farm Store e-commerce project
@@ -91,196 +76,126 @@ My digital marketing work includes:
 - OnPoint e-commerce livestreams
 - Van Lang Culture JSC
 
-These projects include experience with content strategy, social media, e-commerce, promotions, email marketing, SEO, and customer engagement.
+### Skills highlighted
+
+**Content strategy · Social media · E-commerce · SEO · Promotions · Customer engagement**
 
 ------------------------------------------------------------------------
 
-## Digital Marketing Project Example
+## Marketing Analytics & Résumé
 
-### Avenue Shabu
+The portfolio also highlights my experience with:
 
-For this client project, I examined marketing performance and promotional activity.
-
-My work focused on:
-
-- Promotion analysis
-- Sales and cost comparison
-- KPI development
-- Contribution margin
-- Marketing performance recommendations
-
-This project helped me connect marketing activities to business outcomes.
-
-------------------------------------------------------------------------
-
-## Marketing Analytics Experience
-
-My analytics projects demonstrate experience with:
-
+- Marketing performance measurement
+- Customer and conversion analysis
 - Revenue forecasting
-- Customer conversion analysis
-- Demographic analysis
 - Dashboard development
 - Data visualization
 - Business recommendations
 
-Tools used include:
+### Tools
 
-**R, SQL, GA4, BigQuery, Looker Studio, Qualtrics, Quarto, and Excel**
+**R · SQL · GA4 · BigQuery · Looker Studio · Qualtrics · Quarto · Excel**
 
-------------------------------------------------------------------------
-
-## Analytics Project Examples
-
-### Revenue Forecasting
-
-Used historical sales data to examine revenue patterns and support planning decisions.
-
-### Customer Conversion
-
-Analyzed customer characteristics and conversion behavior to identify useful marketing insights.
-
-### Website Traffic Analytics
-
-Used GA4 data to evaluate how visitors interacted with my professional portfolio website.
+The résumé page provides additional information about my education, work experience, skills, and career background.
 
 ------------------------------------------------------------------------
 
 ## Website Traffic Analytics
 
-The GA4 analysis covered:
+The traffic page uses **Google Analytics 4** data collected from my portfolio website.
 
-**November 13–December 12, 2026**
+It includes:
 
-The analysis examined:
-
-- Active users
-- Sessions
+- Users and sessions
 - Engaged sessions
 - Engagement rate
 - Page views
 - Traffic sources
-- Top pages
-- Device categories
-
-The data was exported from GA4 and summarized in a Quarto report and Looker Studio dashboard.
+- Most visited pages
+- Device usage
+- Looker Studio dashboard
+- Reproducible report and codebook
 
 ------------------------------------------------------------------------
 
 ## GA4 Results Snapshot
 
-| Metric           | Result |
-|------------------|-------:|
-| Active users     |     11 |
-| Sessions         |     16 |
-| Engaged sessions |      7 |
-| Engagement rate  | 43.75% |
-| Page views       |     56 |
-| Mobile users     |      8 |
-| Desktop users    |      3 |
+### Reporting period: November 13–December 12, 2026
+
+| Metric           |     Result |
+|------------------|-----------:|
+| Active users     |     **11** |
+| Sessions         |     **16** |
+| Engaged sessions |      **7** |
+| Engagement rate  | **43.75%** |
+| Page views       |     **56** |
 
 ------------------------------------------------------------------------
 
-## GA4 Metrics Visualized
+## Main Traffic Insights
 
-::::::::::: {style="font-size: 0.75em; text-align: left; max-width: 900px; margin: auto;"}
-<p><strong>Page views</strong></p>
-
-:::: {style="background:#eadde1; height:34px; width:100%; border-radius:6px;"}
-::: {style="background:#8b6571; height:34px; width:100%; border-radius:6px; padding-left:12px; color:white; line-height:34px;"}
-56
-:::
-::::
-
-<p><strong>Sessions</strong></p>
-
-:::: {style="background:#eadde1; height:34px; width:100%; border-radius:6px;"}
-::: {style="background:#9b7882; height:34px; width:29%; border-radius:6px; padding-left:12px; color:white; line-height:34px;"}
-16
-:::
-::::
-
-<p><strong>Active users</strong></p>
-
-:::: {style="background:#eadde1; height:34px; width:100%; border-radius:6px;"}
-::: {style="background:#a98791; height:34px; width:20%; border-radius:6px; padding-left:12px; color:white; line-height:34px;"}
-11
-:::
-::::
-
-<p><strong>Engaged sessions</strong></p>
-
-:::: {style="background:#eadde1; height:34px; width:100%; border-radius:6px;"}
-::: {style="background:#b999a1; height:34px; width:13%; border-radius:6px; padding-left:12px; color:white; line-height:34px;"}
-7
-:::
-::::
-:::::::::::
+- The homepage received the most attention.
+- The website recorded **56 total page views**.
+- **72.7% of active users were on mobile devices.**
+- Mobile layout, readable text, and visible buttons are important.
+- Most recorded sessions came through the Direct channel.
+- More data will be collected before making long-term conclusions.
 
 ------------------------------------------------------------------------
 
-## Website Traffic Findings
+## Looker Studio Dashboard
 
-The homepage was the most visited page, with **27 views** out of 56 total page views.
+The embedded dashboard provides an interactive view of:
 
-Mobile visitors represented **8 of 11 active users**, or approximately **72.7%** of active users.
+- Website traffic over time
+- Sessions and active users
+- Page views
+- Engagement rate
+- Browser usage
+- Device categories
+- Page-level performance
 
-The traffic acquisition export showed **16 Direct sessions**, including **7 engaged sessions**.
-
-These results suggest that the homepage and mobile experience are especially important for the portfolio.
-
-------------------------------------------------------------------------
-
-## Website Improvements
-
-Based on the initial traffic results, I would:
-
-- Make the résumé and project links easier to find.
-- Improve the mobile layout and navigation.
-- Add stronger links between project pages.
-- Use UTM links when sharing the website.
-- Check inconsistent `.html` and non-`.html` page URLs.
-- Continue collecting data before making long-term conclusions.
+The dashboard makes the GA4 results easier to explore and communicate.
 
 ------------------------------------------------------------------------
 
-## Data Limitations
+## RevealJS Design & Technical Skills
 
-This is an early analysis because GA4 was recently connected to the website.
-
-The traffic-source export included only the Direct channel, so a complete comparison of acquisition channels was not possible.
-
-The results may also include my own visits while testing the website. Therefore, these results should be treated as an initial baseline.
-
-------------------------------------------------------------------------
-
-## Technical Implementation
-
-The portfolio was created using:
+This presentation was created with:
 
 - Quarto
-- Markdown and QMD files
-- HTML
+- Markdown
+- RevealJS
 - SCSS
 - GitHub
 - Netlify
-- GA4
-- Looker Studio
 
-The project is reproducible because the website content, styling, and report files are stored in the GitHub repository.
+### Styling choices
+
+- Custom sage-green theme
+- Consistent typography
+- Slide numbers and footer
+- Tables and data visuals
+- Fade transitions
+- Reproducible source code
 
 ------------------------------------------------------------------------
 
-## What This Portfolio Demonstrates
+## Future Development
 
-This portfolio shows my ability to:
+This portfolio is an ongoing professional project.
 
-- Plan and organize a professional website
-- Communicate marketing experience clearly
-- Analyze marketing and customer data
-- Create visual reports and presentations
-- Use digital marketing and analytics tools
-- Translate analysis into practical recommendations
+I plan to continue updating it by:
+
+- Adding new marketing and analytics projects
+- Expanding the GA4 reporting period
+- Improving the Looker Studio dashboard
+- Adding stronger project results
+- Updating my résumé and skills
+- Aligning the website with my career goals and work experience
+
+[The portfolio will grow as my professional experience grows.]{style="color:#C58B65;"}
 
 ------------------------------------------------------------------------
 
@@ -288,7 +203,12 @@ This portfolio shows my ability to:
 
 Thank you for reviewing my portfolio.
 
-I am interested in opportunities related to digital marketing, marketing analytics, and customer insights.
+I am interested in opportunities related to:
+
+- Digital marketing
+- Marketing analytics
+- Customer insights
+- Marketing performance measurement
 
 [Visit my portfolio](https://gracesenportfolio.netlify.app/)
 

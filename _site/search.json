@@ -205,128 +205,128 @@
   {
     "objectID": "presentation.html#grace-sen-digital-marketing-portfolio",
     "href": "presentation.html#grace-sen-digital-marketing-portfolio",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Grace Sen | Digital Marketing Portfolio",
     "text": "Grace Sen | Digital Marketing Portfolio\nDigital Marketing and Marketing Analytics\nGrace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
   },
   {
     "objectID": "presentation.html#project-purpose",
     "href": "presentation.html#project-purpose",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Project Purpose",
     "text": "Project Purpose\nThis portfolio was created to present my background and project experience to:\n\nEmployers and recruiters\nDigital marketing teams\nMarketing analytics teams\nSmall-business clients\n\nThe website brings together my marketing, analytics, research, and e-commerce experience in one place."
   },
   {
     "objectID": "presentation.html#my-career-focus",
     "href": "presentation.html#my-career-focus",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "My Career Focus",
     "text": "My Career Focus\nI am interested in roles related to:\n\nDigital marketing\nMarketing analytics\nCustomer insights\nMarketing performance measurement\nE-commerce and campaign analysis\n\nMy goal is to connect customer behavior and marketing data to practical business recommendations."
   },
   {
     "objectID": "presentation.html#website-structure",
     "href": "presentation.html#website-structure",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Website Structure",
-    "text": "Website Structure\nThe portfolio includes:\n\nHome page\nDigital Marketing projects\nMarketing Analytics projects\nRésumé\nWebsite Traffic Analytics\nRevealJS presentation\n\nThe navigation allows visitors to quickly find my background, skills, work samples, and contact information."
+    "text": "Website Structure\nThe website includes:\n\nHome — personal introduction and career focus\nDigital Marketing — marketing strategy and client projects\nMarketing Analytics — analytics projects and case studies\nRésumé — education, experience, and skills\nWebsite Traffic — GA4 and Looker Studio analysis\nPresentation — this RevealJS portfolio presentation"
   },
   {
     "objectID": "presentation.html#design-philosophy",
     "href": "presentation.html#design-philosophy",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Design Philosophy",
-    "text": "Design Philosophy\nThe website uses a simple and professional visual style.\n\nDusty rose and cocoa color palette\nConsistent typography\nClear headings and navigation\nShort project summaries\nVisual examples for selected projects\nResponsive layout for different screen sizes\n\nThe goal is to make the website professional while still showing my personal style."
+    "text": "Design Philosophy\nSimple, professional, and easy to navigate\n\nSage-green and cream color palette\nConsistent typography and spacing\nClear navigation\nShort project summaries\nResponsive layout\nData presented in a practical way\n\nThe design will continue to evolve with my career goals and work experience."
   },
   {
     "objectID": "presentation.html#digital-marketing-experience",
     "href": "presentation.html#digital-marketing-experience",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Digital Marketing Experience",
     "text": "Digital Marketing Experience\nMy digital marketing work includes:\n\nAvenue Shabu client project\nCPP Farm Store e-commerce project\nWellness Ranch Therapy\nOnPoint e-commerce livestreams\nVan Lang Culture JSC\n\nThese projects include experience with content strategy, social media, e-commerce, promotions, email marketing, SEO, and customer engagement."
   },
   {
     "objectID": "presentation.html#digital-marketing-project-example",
     "href": "presentation.html#digital-marketing-project-example",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Digital Marketing Project Example",
     "text": "Digital Marketing Project Example\nAvenue Shabu\nFor this client project, I examined marketing performance and promotional activity.\nMy work focused on:\n\nPromotion analysis\nSales and cost comparison\nKPI development\nContribution margin\nMarketing performance recommendations\n\nThis project helped me connect marketing activities to business outcomes."
   },
   {
     "objectID": "presentation.html#marketing-analytics-experience",
     "href": "presentation.html#marketing-analytics-experience",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Marketing Analytics Experience",
     "text": "Marketing Analytics Experience\nMy analytics projects demonstrate experience with:\n\nRevenue forecasting\nCustomer conversion analysis\nDemographic analysis\nDashboard development\nData visualization\nBusiness recommendations\n\nTools used include:\nR, SQL, GA4, BigQuery, Looker Studio, Qualtrics, Quarto, and Excel"
   },
   {
     "objectID": "presentation.html#analytics-project-examples",
     "href": "presentation.html#analytics-project-examples",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Analytics Project Examples",
     "text": "Analytics Project Examples\nRevenue Forecasting\nUsed historical sales data to examine revenue patterns and support planning decisions.\nCustomer Conversion\nAnalyzed customer characteristics and conversion behavior to identify useful marketing insights.\nWebsite Traffic Analytics\nUsed GA4 data to evaluate how visitors interacted with my professional portfolio website."
   },
   {
     "objectID": "presentation.html#website-traffic-analytics-1",
     "href": "presentation.html#website-traffic-analytics-1",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Website Traffic Analytics",
     "text": "Website Traffic Analytics\nThe GA4 analysis covered:\nNovember 13–December 12, 2026\nThe analysis examined:\n\nActive users\nSessions\nEngaged sessions\nEngagement rate\nPage views\nTraffic sources\nTop pages\nDevice categories\n\nThe data was exported from GA4 and summarized in a Quarto report and Looker Studio dashboard."
   },
   {
     "objectID": "presentation.html#ga4-results-snapshot",
     "href": "presentation.html#ga4-results-snapshot",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "GA4 Results Snapshot",
-    "text": "GA4 Results Snapshot\n\n\n\nMetric\nResult\n\n\n\n\nActive users\n11\n\n\nSessions\n16\n\n\nEngaged sessions\n7\n\n\nEngagement rate\n43.75%\n\n\nPage views\n56\n\n\nMobile users\n8\n\n\nDesktop users\n3"
+    "text": "GA4 Results Snapshot\nReporting period: November 13–December 12, 2026\n\n\n\nMetric\nResult\n\n\n\n\nActive users\n11\n\n\nSessions\n16\n\n\nEngaged sessions\n7\n\n\nEngagement rate\n43.75%\n\n\nPage views\n56"
   },
   {
     "objectID": "presentation.html#ga4-metrics-visualized",
     "href": "presentation.html#ga4-metrics-visualized",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "GA4 Metrics Visualized",
     "text": "GA4 Metrics Visualized\n\n\nPage views\n\n\n\n56\n\n\n\nSessions\n\n\n\n16\n\n\n\nActive users\n\n\n\n11\n\n\n\nEngaged sessions\n\n\n\n7"
   },
   {
     "objectID": "presentation.html#website-traffic-findings",
     "href": "presentation.html#website-traffic-findings",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Website Traffic Findings",
     "text": "Website Traffic Findings\nThe homepage was the most visited page, with 27 views out of 56 total page views.\nMobile visitors represented 8 of 11 active users, or approximately 72.7% of active users.\nThe traffic acquisition export showed 16 Direct sessions, including 7 engaged sessions.\nThese results suggest that the homepage and mobile experience are especially important for the portfolio."
   },
   {
     "objectID": "presentation.html#website-improvements",
     "href": "presentation.html#website-improvements",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Website Improvements",
     "text": "Website Improvements\nBased on the initial traffic results, I would:\n\nMake the résumé and project links easier to find.\nImprove the mobile layout and navigation.\nAdd stronger links between project pages.\nUse UTM links when sharing the website.\nCheck inconsistent .html and non-.html page URLs.\nContinue collecting data before making long-term conclusions."
   },
   {
     "objectID": "presentation.html#data-limitations",
     "href": "presentation.html#data-limitations",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Data Limitations",
     "text": "Data Limitations\nThis is an early analysis because GA4 was recently connected to the website.\nThe traffic-source export included only the Direct channel, so a complete comparison of acquisition channels was not possible.\nThe results may also include my own visits while testing the website. Therefore, these results should be treated as an initial baseline."
   },
   {
     "objectID": "presentation.html#technical-implementation",
     "href": "presentation.html#technical-implementation",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Technical Implementation",
     "text": "Technical Implementation\nThe portfolio was created using:\n\nQuarto\nMarkdown and QMD files\nHTML\nSCSS\nGitHub\nNetlify\nGA4\nLooker Studio\n\nThe project is reproducible because the website content, styling, and report files are stored in the GitHub repository."
   },
   {
     "objectID": "presentation.html#what-this-portfolio-demonstrates",
     "href": "presentation.html#what-this-portfolio-demonstrates",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "What This Portfolio Demonstrates",
     "text": "What This Portfolio Demonstrates\nThis portfolio shows my ability to:\n\nPlan and organize a professional website\nCommunicate marketing experience clearly\nAnalyze marketing and customer data\nCreate visual reports and presentations\nUse digital marketing and analytics tools\nTranslate analysis into practical recommendations"
   },
   {
     "objectID": "presentation.html#thank-you",
     "href": "presentation.html#thank-you",
-    "title": "Grace Sen | Digital Marketing Portfolio",
+    "title": "Grace Sen | Portfolio Website",
     "section": "Thank You",
-    "text": "Thank You\nThank you for reviewing my portfolio.\nI am interested in opportunities related to digital marketing, marketing analytics, and customer insights.\nVisit my portfolio\nContact me\nLinkedIn"
+    "text": "Thank You\nThank you for reviewing my portfolio.\nI am interested in opportunities related to:\n\nDigital marketing\nMarketing analytics\nCustomer insights\nMarketing performance measurement\n\nVisit my portfolio\nContact me\nLinkedIn"
   },
   {
     "objectID": "resume.html",
@@ -460,5 +460,68 @@
     "title": "Contact Us",
     "section": "",
     "text": "Template"
+  },
+  {
+    "objectID": "presentation.html#my-professional-portfolio",
+    "href": "presentation.html#my-professional-portfolio",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "My Professional Portfolio",
+    "text": "My Professional Portfolio\nDigital Marketing & Marketing Analytics\nGrace Sen\nM.S. Digital Marketing\nCal Poly Pomona\nView my portfolio"
+  },
+  {
+    "objectID": "presentation.html#portfolio-purpose",
+    "href": "presentation.html#portfolio-purpose",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "Portfolio Purpose",
+    "text": "Portfolio Purpose\nThis website is designed for:\n\nEmployers and recruiters\nDigital marketing teams\nMarketing analytics teams\nSmall-business clients\n\nMain goal\nTo present my experience, projects, technical skills, and career direction in one professional portfolio."
+  },
+  {
+    "objectID": "presentation.html#digital-marketing-projects",
+    "href": "presentation.html#digital-marketing-projects",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "Digital Marketing Projects",
+    "text": "Digital Marketing Projects\nMy digital marketing experience includes:\n\nAvenue Shabu client project\nCPP Farm Store e-commerce project\nWellness Ranch Therapy\nOnPoint e-commerce livestreams\nVan Lang Culture JSC\n\nSkills highlighted\nContent strategy · Social media · E-commerce · SEO · Promotions · Customer engagement"
+  },
+  {
+    "objectID": "presentation.html#marketing-analytics-résumé",
+    "href": "presentation.html#marketing-analytics-résumé",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "Marketing Analytics & Résumé",
+    "text": "Marketing Analytics & Résumé\nThe portfolio also highlights my experience with:\n\nMarketing performance measurement\nCustomer and conversion analysis\nRevenue forecasting\nDashboard development\nData visualization\nBusiness recommendations\n\nTools\nR · SQL · GA4 · BigQuery · Looker Studio · Qualtrics · Quarto · Excel\nThe résumé page provides additional information about my education, work experience, skills, and career background."
+  },
+  {
+    "objectID": "presentation.html#website-traffic-analytics",
+    "href": "presentation.html#website-traffic-analytics",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "Website Traffic Analytics",
+    "text": "Website Traffic Analytics\nThe traffic page uses Google Analytics 4 data collected from my portfolio website.\nIt includes:\n\nUsers and sessions\nEngaged sessions\nEngagement rate\nPage views\nTraffic sources\nMost visited pages\nDevice usage\nLooker Studio dashboard\nReproducible report and codebook"
+  },
+  {
+    "objectID": "presentation.html#main-traffic-insights",
+    "href": "presentation.html#main-traffic-insights",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "Main Traffic Insights",
+    "text": "Main Traffic Insights\n\nThe homepage received the most attention.\nThe website recorded 56 total page views.\n72.7% of active users were on mobile devices.\nMobile layout, readable text, and visible buttons are important.\nMost recorded sessions came through the Direct channel.\nMore data will be collected before making long-term conclusions."
+  },
+  {
+    "objectID": "presentation.html#looker-studio-dashboard",
+    "href": "presentation.html#looker-studio-dashboard",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "Looker Studio Dashboard",
+    "text": "Looker Studio Dashboard\nThe embedded dashboard provides an interactive view of:\n\nWebsite traffic over time\nSessions and active users\nPage views\nEngagement rate\nBrowser usage\nDevice categories\nPage-level performance\n\nThe dashboard makes the GA4 results easier to explore and communicate."
+  },
+  {
+    "objectID": "presentation.html#revealjs-design-technical-skills",
+    "href": "presentation.html#revealjs-design-technical-skills",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "RevealJS Design & Technical Skills",
+    "text": "RevealJS Design & Technical Skills\nThis presentation was created with:\n\nQuarto\nMarkdown\nRevealJS\nSCSS\nGitHub\nNetlify\n\nStyling choices\n\nCustom sage-green theme\nConsistent typography\nSlide numbers and footer\nTables and data visuals\nFade transitions\nReproducible source code"
+  },
+  {
+    "objectID": "presentation.html#future-development",
+    "href": "presentation.html#future-development",
+    "title": "Grace Sen | Portfolio Website",
+    "section": "Future Development",
+    "text": "Future Development\nThis portfolio is an ongoing professional project.\nI plan to continue updating it by:\n\nAdding new marketing and analytics projects\nExpanding the GA4 reporting period\nImproving the Looker Studio dashboard\nAdding stronger project results\nUpdating my résumé and skills\nAligning the website with my career goals and work experience\n\nThe portfolio will grow as my professional experience grows."
   }
 ]
