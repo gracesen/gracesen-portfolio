@@ -1,63 +1,109 @@
+/*-------------------------------------------------
+  Sage Green RevealJS Presentation Theme
+--------------------------------------------------*/
+
 /*-- scss:defaults --*/
 
-$body-bg: #faf7f5;
-$body-color: #30292b;
-$link-color: #805b65;
-$presentation-heading-color: #805b65;
-$presentation-heading-font: "Georgia", serif;
-$presentation-font-size-root: 30px;
+$primary: #526B5D;       // Sage green
+$secondary: #A8B9A5;     // Soft sage
+$accent: #C58B65;        // Warm terracotta
+$highlight: #D8B49A;     // Light peach
+$background: #FAF8F2;    // Cream
+$text: #29332D;          // Dark green
 
 /*-- scss:rules --*/
 
 .reveal {
-  font-family: "Poppins", Arial, sans-serif;
+  background-color: $background;
+  color: $text;
+  font-family: "Poppins", sans-serif;
+}
+
+.reveal .slides {
+  text-align: left;
 }
 
 .reveal h1,
 .reveal h2,
-.reveal h3 {
-  font-family: "Georgia", serif;
-  color: #805b65;
+.reveal h3,
+.reveal h4 {
+  color: $primary;
+  font-family: "Lora", serif;
+  font-weight: 600;
 }
 
 .reveal h1 {
-  font-size: 2.1em;
+  font-size: 2.2em;
 }
 
 .reveal h2 {
-  font-size: 1.5em;
-  border-bottom: 3px solid #b9c9b1;
+  border-bottom: 3px solid $secondary;
   padding-bottom: 0.25em;
 }
 
 .reveal h3 {
-  color: #c58b62;
-}
-
-.reveal p,
-.reveal li {
-  line-height: 1.45;
-}
-
-.reveal strong {
-  color: #805b65;
-}
-
-.reveal img {
-  max-height: 430px;
-  object-fit: contain;
-  border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(48, 41, 43, 0.15);
-}
-
-.reveal .columns {
-  align-items: center;
+  color: $accent;
 }
 
 .reveal a {
-  color: #805b65;
+  color: $primary;
+  text-decoration: underline;
+}
+
+.reveal a:hover {
+  color: $accent;
+}
+
+.reveal strong {
+  color: $primary;
+}
+
+.reveal ul li::marker {
+  color: $accent;
+}
+
+.reveal blockquote {
+  border-left: 5px solid $secondary;
+  background-color: rgba($secondary, 0.2);
+  padding: 0.8em 1em;
+  color: $text;
+}
+
+.reveal table {
+  border-collapse: collapse;
+  font-size: 0.8em;
+}
+
+.reveal th {
+  background-color: $primary;
+  color: #FFFFFF;
+}
+
+.reveal td {
+  border: 1px solid $secondary;
+}
+
+.reveal .progress {
+  background-color: $secondary;
+}
+
+.reveal .progress span {
+  background-color: $primary;
+}
+
+.reveal .controls {
+  color: $primary;
 }
 
 .reveal .slide-number {
-  color: #805b65;
+  color: $primary;
+}
+
+.reveal .footer {
+  color: $primary;
+  font-size: 0.7em;
+}
+
+.reveal .alert {
+  color: $accent;
 }
