@@ -1,5 +1,10 @@
 ---
 title: "Marketing Analytics"
+
+format:
+  html:
+    toc: false
+
 listing:
   contents: projects/marketing-analytics
   type: grid

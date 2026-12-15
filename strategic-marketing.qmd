@@ -1,7 +1,8 @@
 ---
 title: "Digital Marketing"
-toc: true
-toc-depth: 2
+format:
+  html:
+    toc: false
 ---
 
 This page features selected academic, client-based, and professional experiences in digital marketing, e-commerce, customer research, and content development.
